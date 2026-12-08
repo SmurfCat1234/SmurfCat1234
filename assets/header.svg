@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="190" viewBox="0 0 900 190" role="img" aria-label="SmurfCat1234: Rust · wgpu · Vulkan / Metal rendering / iOS, macOS and Android app development / Networking and UI bug fixes / LifeOS: Rust core, egui and Tauri front ends / Self-hosted AI agents and automation">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="190" viewBox="0 0 900 190" role="img" aria-label="SmurfCat1234: Rust · wgpu · Vulkan rendering / iOS, macOS and Android app development / Networking and UI bug fixes / LifeOS: Rust core, egui and Tauri front ends / Self-hosted AI agents and automation">
 <defs>
   <linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#b6f23a"/><stop offset="1" stop-color="#6fd3a8"/></linearGradient>
   <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0v24" fill="none" stroke="#1b2418" stroke-width="1"/></pattern>
@@ -14,7 +14,7 @@
   .l0 { animation: k0 20.0s steps(1) infinite; }
   .c0 { animation: w0 20.0s infinite; }
   @keyframes k0 { 0% { opacity: 0 } 0.00% { opacity: 1 } 19.75% { opacity: 0 } }
-  @keyframes w0 { 0%, 0.00% { width: 0; animation-timing-function: steps(38, end) } 8.00%, 17.50% { width: 387.6px; animation-timing-function: ease-in } 19.75%, 100% { width: 0 } }
+  @keyframes w0 { 0%, 0.00% { width: 0; animation-timing-function: steps(30, end) } 8.00%, 17.50% { width: 306.0px; animation-timing-function: ease-in } 19.75%, 100% { width: 0 } }
   .l1 { animation: k1 20.0s steps(1) infinite; }
   .c1 { animation: w1 20.0s infinite; }
   @keyframes k1 { 0% { opacity: 0 } 20.00% { opacity: 1 } 39.75% { opacity: 0 } }
@@ -42,7 +42,7 @@
 <g transform="translate(44,134)">
   <text x="0" y="0" class="prompt">&gt;</text>
   <g transform="translate(22,0)">
-<g class="l0"><clipPath id="cp0"><rect class="c0" x="0" y="-20" height="30" width="0"/></clipPath><text clip-path="url(#cp0)" class="type" textLength="387.6" lengthAdjust="spacing">Rust · wgpu · Vulkan / Metal rendering</text></g>
+<g class="l0"><clipPath id="cp0"><rect class="c0" x="0" y="-20" height="30" width="0"/></clipPath><text clip-path="url(#cp0)" class="type" textLength="306.0" lengthAdjust="spacing">Rust · wgpu · Vulkan rendering</text></g>
 <g class="l1"><clipPath id="cp1"><rect class="c1" x="0" y="-20" height="30" width="0"/></clipPath><text clip-path="url(#cp1)" class="type" textLength="387.6" lengthAdjust="spacing">iOS, macOS and Android app development</text></g>
 <g class="l2"><clipPath id="cp2"><rect class="c2" x="0" y="-20" height="30" width="0"/></clipPath><text clip-path="url(#cp2)" class="type" textLength="275.4" lengthAdjust="spacing">Networking and UI bug fixes</text></g>
 <g class="l3"><clipPath id="cp3"><rect class="c3" x="0" y="-20" height="30" width="0"/></clipPath><text clip-path="url(#cp3)" class="type" textLength="448.8" lengthAdjust="spacing">LifeOS: Rust core, egui and Tauri front ends</text></g>

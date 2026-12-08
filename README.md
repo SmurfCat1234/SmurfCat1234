@@ -11,7 +11,6 @@
   <img src="https://img.shields.io/badge/SQL-2B625F?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL">
   <br>
   <img src="https://img.shields.io/badge/Vulkan-AC162C?style=for-the-badge&logo=vulkan&logoColor=white" alt="Vulkan">
-  <img src="https://img.shields.io/badge/Metal-555555?style=for-the-badge&logo=apple&logoColor=white" alt="Metal">
   <img src="https://img.shields.io/badge/wgpu-2B2B2B?style=for-the-badge&logo=webgpu&logoColor=white" alt="wgpu">
   <img src="https://img.shields.io/badge/OpenGL_ES-5586A4?style=for-the-badge&logo=opengl&logoColor=white" alt="OpenGL ES">
   <img src="https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=macos&logoColor=white" alt="macOS">
@@ -28,9 +27,21 @@
 
 ## About
 
-Most of my time goes into [Aurora Viewer](https://github.com/Aurora-Viewer/Aurora-Viewer), an open-source 3D virtual-world client written in Rust with a wgpu renderer (Vulkan, Metal, OpenGL ES). I work on the parts users feel: frame time, long stalls, data that never finishes loading, and small UI bugs that make an app feel broken. Outside of that I build iOS, macOS and Android apps and websites, and I have helped test and fix the project's builds on those platforms.
+Most of my time goes into [Aurora Viewer](https://github.com/Aurora-Viewer/Aurora-Viewer), an open-source 3D virtual-world client written in Rust with a wgpu renderer (Vulkan, OpenGL ES). I work on the parts users feel: frame time, long stalls, data that never finishes loading, and small UI bugs that make an app feel broken. Outside of that I build iOS, macOS and Android apps and websites.
 
-How I usually work: turn a vague report into steps someone else can reproduce, find the cause, fix it, then measure the result and write down how to test it. When a bug also exists in the older C++ code the project learns from, I send the fix there too.
+**What I work on**
+
+- **Performance**: measure first, change one thing, measure again. One of my changes made cut-out grass and foliage up to 75 % cheaper on the GPU without changing a pixel of the image.
+- **Reliability**: loads that stall, requests that fail after a server handoff, freezes with very large data sets. I find where the state goes wrong and add the retry, the timeout or the missing check.
+- **Cross-platform builds**: Windows is my main machine; I also build and test on macOS, Linux, iOS and Android, including Android CI with lint and smoke tests.
+- **Upstream fixes**: when a bug lives in a library or in older code the project learns from, I send the fix there too, for example to [wgpu](https://github.com/gfx-rs/wgpu) (merged).
+- **Localization**: interface translations and locale handling for 20 languages (in review).
+
+**How I work**
+
+I start by turning a vague report like "it freezes sometimes" into steps anyone can reproduce. Then I find the cause, fix it, measure the result and write down how to test it, so a reviewer can check the claim instead of trusting it. I use AI coding agents (Claude Code, Codex, Cursor) every day, under written review rules: each change gets a real diff review, CI and a manual test before it goes in.
+
+**Also interested in**: running LLMs and agents locally, 3D content tools (Blender, Unity), and small Python data projects.
 
 ## Selected work
 

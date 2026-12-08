@@ -203,7 +203,7 @@ def repos_card(s):
 
 def header():
     lines = [
-        "Rust · wgpu · Vulkan / Metal rendering",
+        "Rust · wgpu · Vulkan rendering",
         "iOS, macOS and Android app development",
         "Networking and UI bug fixes",
         "LifeOS: Rust core, egui and Tauri front ends",
