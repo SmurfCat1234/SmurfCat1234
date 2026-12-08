@@ -35,7 +35,7 @@ Most of my time goes into [Aurora Viewer](https://github.com/Aurora-Viewer/Auror
 - **Reliability**: loads that stall, requests that fail after a server handoff, freezes with very large data sets. I find where the state goes wrong and add the retry, the timeout or the missing check.
 - **Cross-platform builds**: Windows is my main machine; I also build and test on macOS, Linux, iOS and Android, including Android CI with lint and smoke tests.
 - **Upstream fixes**: when a bug lives in a library or in older code the project learns from, I send the fix there too, for example to [wgpu](https://github.com/gfx-rs/wgpu) (merged).
-- **Localization**: interface translations and locale handling for 20 languages (in review).
+- **Review and testing**: I review other contributors' pull requests, run them through CI on my fork, and write step-by-step QA checks for Windows, Linux and macOS.
 
 **How I work**
 
@@ -69,7 +69,7 @@ I start by turning a vague report like "it freezes sometimes" into steps anyone 
 
 - Ray tracing that no longer drops to 5 fps while heavy avatars load (avatar rebuilds 12 → 1)
 - Built-in video recording, 9:16 portrait mode and GPU-accelerated 4K/8K capture
-- Interface translations for 20 languages
+- Chat improvements: link previews, inline media and per-site trust controls
 
 </details>
 
