@@ -1,5 +1,3 @@
-# Tech Stack
-
 <!-- Rust refers to Fieldnotes RAG. -->
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=fff)
 ![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
@@ -15,3 +13,7 @@
 
 ## Projects & Contributions
 -->
+
+# GitHub Stats
+
+<img src="./github-stats.png" width="430" alt="Public GitHub activity as of December 8, 2026. 85 pull requests opened, 24 issues opened, and 29 public repositories.">
