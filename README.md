@@ -1,17 +1,26 @@
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="SmurfCat1234: Rust and wgpu/Vulkan rendering, performance work and bug fixes in a Second Life viewer">
+  <img src="./assets/header.svg" width="100%" alt="SmurfCat1234: Rust and wgpu rendering, iOS, macOS and Android app development, networking and UI bug fixes, LifeOS, self-hosted AI agents">
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Rust-B7410E?style=for-the-badge&logo=rust&logoColor=white" alt="Rust">
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++">
-  <img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python">
+  <img src="https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white" alt="Swift">
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python">
   <img src="https://img.shields.io/badge/SQL-2B625F?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL">
   <br>
   <img src="https://img.shields.io/badge/Vulkan-AC162C?style=for-the-badge&logo=vulkan&logoColor=white" alt="Vulkan">
+  <img src="https://img.shields.io/badge/Metal-555555?style=for-the-badge&logo=apple&logoColor=white" alt="Metal">
   <img src="https://img.shields.io/badge/wgpu-2B2B2B?style=for-the-badge&logo=webgpu&logoColor=white" alt="wgpu">
   <img src="https://img.shields.io/badge/OpenGL_ES-5586A4?style=for-the-badge&logo=opengl&logoColor=white" alt="OpenGL ES">
+  <img src="https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=macos&logoColor=white" alt="macOS">
+  <img src="https://img.shields.io/badge/iOS-1C1C1E?style=for-the-badge&logo=ios&logoColor=white" alt="iOS">
+  <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=black" alt="Android">
+  <br>
+  <img src="https://img.shields.io/badge/Tauri-24C8D8?style=for-the-badge&logo=tauri&logoColor=black" alt="Tauri">
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
+  <img src="https://img.shields.io/badge/Tailwind_CSS-0F172A?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind CSS">
   <img src="https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white" alt="CMake">
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions">
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
@@ -19,9 +28,9 @@
 
 ## About
 
-I work mostly on desktop software, and most of my time goes into [Aurora Viewer](https://github.com/Aurora-Viewer/Aurora-Viewer), a Second Life viewer written in Rust with a wgpu / Vulkan renderer. I care about the parts users feel: frame time, long stalls, inventory that never finishes loading, and small UI bugs that make an app feel broken.
+Most of my time goes into [Aurora Viewer](https://github.com/Aurora-Viewer/Aurora-Viewer), an open-source 3D virtual-world client written in Rust with a wgpu renderer (Vulkan, Metal, OpenGL ES). I work on the parts users feel: frame time, long stalls, data that never finishes loading, and small UI bugs that make an app feel broken. Outside of that I build iOS, macOS and Android apps and websites, and I have helped test and fix the project's builds on those platforms.
 
-How I usually work: turn a vague report into steps someone else can reproduce, find the cause, fix it, then measure the result and write down how to test it. When the bug is shared with other viewers, I compare against the C++ code it came from ([Firestorm](https://github.com/FirestormViewer/phoenix-firestorm), the [official viewer](https://github.com/secondlife/viewer)) and send the fix there too.
+How I usually work: turn a vague report into steps someone else can reproduce, find the cause, fix it, then measure the result and write down how to test it. When a bug also exists in the older C++ code the project learns from, I send the fix there too.
 
 ## Selected work
 
@@ -29,10 +38,19 @@ How I usually work: turn a vague report into steps someone else can reproduce, f
 |:-:|---|---|
 | ⚡ | [Cut-out grass and foliage up to 75 % cheaper on the GPU, up to +52 % FPS, same image](https://github.com/Aurora-Viewer/Aurora-Viewer/pull/5527) | Aurora Viewer · merged |
 | 🧩 | [Query Vulkan 1.2 descriptor-indexing features on devices that lack the extension name (Android emulator)](https://github.com/gfx-rs/wgpu/pull/11227) | gfx-rs/wgpu · merged |
-| 📦 | [Recover stalled inventory loads and restore late login attachments](https://github.com/Aurora-Viewer/Aurora-Viewer/pull/3888) | Aurora Viewer · merged |
-| 🔁 | [Retry inventory folder reads after a previous region returns 403](https://github.com/Aurora-Viewer/Aurora-Viewer/pull/5174) | Aurora Viewer · merged |
-| 🧭 | [Bring your teleport history with you](https://github.com/Aurora-Viewer/Aurora-Viewer/pull/4448) | Aurora Viewer · merged |
-| 🔍 | [Deduplicate overlapping AIS inventory reads](https://github.com/FirestormViewer/phoenix-firestorm/pull/332) · [same fix for the official viewer](https://github.com/secondlife/viewer/pull/6757) | Firestorm · Second Life · in review |
+| 📦 | [Recover stalled loads and restore late login attachments](https://github.com/Aurora-Viewer/Aurora-Viewer/pull/3888) | Aurora Viewer · merged |
+| 🔁 | [Retry folder reads after a previous server returns 403](https://github.com/Aurora-Viewer/Aurora-Viewer/pull/5174) | Aurora Viewer · merged |
+| 🤖 | [Android: fix world rendering on OpenGL ES 3.0 / 3.1](https://github.com/OliveiraLands/Aurora-Viewer/pull/2) · [CI build, lint and smoke tests](https://github.com/OliveiraLands/Aurora-Viewer/pull/5) | Android build · in review |
+| 🔍 | [Deduplicate overlapping inventory reads](https://github.com/FirestormViewer/phoenix-firestorm/pull/332) in the upstream C++ code | Firestorm · in review |
+
+## Side projects
+
+| | Project | Stack |
+|:-:|---|---|
+| 🗂️ | **LifeOS** (private): a personal planning app that treats goals, habits and tasks like a Git repository, with one shared Rust core and two front ends | Rust · egui · Tauri 2 · React · Tailwind |
+| 📱 | **iOS and macOS apps**: a consumer iOS app written by hand in Swift, built and tested in Xcode and the iOS Simulator; also helped get a Rust 3D client running on iPhone, iPad and Android | Swift · Xcode · Rust |
+| 🌐 | **Websites**: hand-written sites and web front ends, from landing pages to app dashboards | TypeScript · React · HTML / CSS |
+| 🛰️ | **Self-hosted AI agents**: I set up and run several agent profiles on my own machine and a cloud VM, with Discord and Telegram bots, voice output and a web UI for my phone | Hermes Agent · Linux VM · bot APIs |
 
 <details>
 <summary><b>Also in progress</b></summary>
@@ -40,7 +58,6 @@ How I usually work: turn a vague report into steps someone else can reproduce, f
 
 - Ray tracing that no longer drops to 5 fps while heavy avatars load (avatar rebuilds 12 → 1)
 - Built-in video recording, 9:16 portrait mode and GPU-accelerated 4K/8K capture
-- Android build: OpenGL ES 3.0/3.1 rendering, CI build, lint and smoke tests
 - Interface translations for 20 languages
 
 </details>

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="190" viewBox="0 0 900 190" role="img" aria-label="SmurfCat1234: Rust · wgpu / Vulkan rendering / Performance work in a Second Life viewer / Inventory, networking and UI bug fixes / From &quot;it freezes sometimes&quot; to a repro">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="190" viewBox="0 0 900 190" role="img" aria-label="SmurfCat1234: Rust · wgpu · Vulkan / Metal rendering / iOS, macOS and Android app development / Networking and UI bug fixes / LifeOS: Rust core, egui and Tauri front ends / Self-hosted AI agents and automation">
 <defs>
   <linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#b6f23a"/><stop offset="1" stop-color="#6fd3a8"/></linearGradient>
   <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0v24" fill="none" stroke="#1b2418" stroke-width="1"/></pattern>
@@ -11,22 +11,26 @@
   .scan { animation: scan 6s linear infinite; }
   @keyframes blink { 50% { opacity: 0 } }
   @keyframes scan { from { transform: translateX(-200px) } to { transform: translateX(1100px) } }
-  .l0 { animation: k0 16.0s steps(1) infinite; }
-  .c0 { animation: w0 16.0s infinite; }
-  @keyframes k0 { 0% { opacity: 0 } 0.00% { opacity: 1 } 24.69% { opacity: 0 } }
-  @keyframes w0 { 0%, 0.00% { width: 0; animation-timing-function: steps(30, end) } 10.00%, 21.88% { width: 306.0px; animation-timing-function: ease-in } 24.69%, 100% { width: 0 } }
-  .l1 { animation: k1 16.0s steps(1) infinite; }
-  .c1 { animation: w1 16.0s infinite; }
-  @keyframes k1 { 0% { opacity: 0 } 25.00% { opacity: 1 } 49.69% { opacity: 0 } }
-  @keyframes w1 { 0%, 25.00% { width: 0; animation-timing-function: steps(40, end) } 35.00%, 46.88% { width: 408.0px; animation-timing-function: ease-in } 49.69%, 100% { width: 0 } }
-  .l2 { animation: k2 16.0s steps(1) infinite; }
-  .c2 { animation: w2 16.0s infinite; }
-  @keyframes k2 { 0% { opacity: 0 } 50.00% { opacity: 1 } 74.69% { opacity: 0 } }
-  @keyframes w2 { 0%, 50.00% { width: 0; animation-timing-function: steps(38, end) } 60.00%, 71.88% { width: 387.6px; animation-timing-function: ease-in } 74.69%, 100% { width: 0 } }
-  .l3 { animation: k3 16.0s steps(1) infinite; }
-  .c3 { animation: w3 16.0s infinite; }
-  @keyframes k3 { 0% { opacity: 0 } 75.00% { opacity: 1 } 99.69% { opacity: 0 } }
-  @keyframes w3 { 0%, 75.00% { width: 0; animation-timing-function: steps(38, end) } 85.00%, 96.88% { width: 387.6px; animation-timing-function: ease-in } 99.69%, 100% { width: 0 } }
+  .l0 { animation: k0 20.0s steps(1) infinite; }
+  .c0 { animation: w0 20.0s infinite; }
+  @keyframes k0 { 0% { opacity: 0 } 0.00% { opacity: 1 } 19.75% { opacity: 0 } }
+  @keyframes w0 { 0%, 0.00% { width: 0; animation-timing-function: steps(38, end) } 8.00%, 17.50% { width: 387.6px; animation-timing-function: ease-in } 19.75%, 100% { width: 0 } }
+  .l1 { animation: k1 20.0s steps(1) infinite; }
+  .c1 { animation: w1 20.0s infinite; }
+  @keyframes k1 { 0% { opacity: 0 } 20.00% { opacity: 1 } 39.75% { opacity: 0 } }
+  @keyframes w1 { 0%, 20.00% { width: 0; animation-timing-function: steps(38, end) } 28.00%, 37.50% { width: 387.6px; animation-timing-function: ease-in } 39.75%, 100% { width: 0 } }
+  .l2 { animation: k2 20.0s steps(1) infinite; }
+  .c2 { animation: w2 20.0s infinite; }
+  @keyframes k2 { 0% { opacity: 0 } 40.00% { opacity: 1 } 59.75% { opacity: 0 } }
+  @keyframes w2 { 0%, 40.00% { width: 0; animation-timing-function: steps(27, end) } 48.00%, 57.50% { width: 275.4px; animation-timing-function: ease-in } 59.75%, 100% { width: 0 } }
+  .l3 { animation: k3 20.0s steps(1) infinite; }
+  .c3 { animation: w3 20.0s infinite; }
+  @keyframes k3 { 0% { opacity: 0 } 60.00% { opacity: 1 } 79.75% { opacity: 0 } }
+  @keyframes w3 { 0%, 60.00% { width: 0; animation-timing-function: steps(44, end) } 68.00%, 77.50% { width: 448.8px; animation-timing-function: ease-in } 79.75%, 100% { width: 0 } }
+  .l4 { animation: k4 20.0s steps(1) infinite; }
+  .c4 { animation: w4 20.0s infinite; }
+  @keyframes k4 { 0% { opacity: 0 } 80.00% { opacity: 1 } 99.75% { opacity: 0 } }
+  @keyframes w4 { 0%, 80.00% { width: 0; animation-timing-function: steps(36, end) } 88.00%, 97.50% { width: 367.2px; animation-timing-function: ease-in } 99.75%, 100% { width: 0 } }
   @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .l0 { opacity: 1 } .c0 { width: 900px } }
 </style>
 <rect width="900" height="190" rx="12" fill="#0d1117"/>
@@ -38,10 +42,11 @@
 <g transform="translate(44,134)">
   <text x="0" y="0" class="prompt">&gt;</text>
   <g transform="translate(22,0)">
-<g class="l0"><clipPath id="cp0"><rect class="c0" x="0" y="-20" height="30" width="0"/></clipPath><text clip-path="url(#cp0)" class="type" textLength="306.0" lengthAdjust="spacing">Rust · wgpu / Vulkan rendering</text></g>
-<g class="l1"><clipPath id="cp1"><rect class="c1" x="0" y="-20" height="30" width="0"/></clipPath><text clip-path="url(#cp1)" class="type" textLength="408.0" lengthAdjust="spacing">Performance work in a Second Life viewer</text></g>
-<g class="l2"><clipPath id="cp2"><rect class="c2" x="0" y="-20" height="30" width="0"/></clipPath><text clip-path="url(#cp2)" class="type" textLength="387.6" lengthAdjust="spacing">Inventory, networking and UI bug fixes</text></g>
-<g class="l3"><clipPath id="cp3"><rect class="c3" x="0" y="-20" height="30" width="0"/></clipPath><text clip-path="url(#cp3)" class="type" textLength="387.6" lengthAdjust="spacing">From &quot;it freezes sometimes&quot; to a repro</text></g>
+<g class="l0"><clipPath id="cp0"><rect class="c0" x="0" y="-20" height="30" width="0"/></clipPath><text clip-path="url(#cp0)" class="type" textLength="387.6" lengthAdjust="spacing">Rust · wgpu · Vulkan / Metal rendering</text></g>
+<g class="l1"><clipPath id="cp1"><rect class="c1" x="0" y="-20" height="30" width="0"/></clipPath><text clip-path="url(#cp1)" class="type" textLength="387.6" lengthAdjust="spacing">iOS, macOS and Android app development</text></g>
+<g class="l2"><clipPath id="cp2"><rect class="c2" x="0" y="-20" height="30" width="0"/></clipPath><text clip-path="url(#cp2)" class="type" textLength="275.4" lengthAdjust="spacing">Networking and UI bug fixes</text></g>
+<g class="l3"><clipPath id="cp3"><rect class="c3" x="0" y="-20" height="30" width="0"/></clipPath><text clip-path="url(#cp3)" class="type" textLength="448.8" lengthAdjust="spacing">LifeOS: Rust core, egui and Tauri front ends</text></g>
+<g class="l4"><clipPath id="cp4"><rect class="c4" x="0" y="-20" height="30" width="0"/></clipPath><text clip-path="url(#cp4)" class="type" textLength="367.2" lengthAdjust="spacing">Self-hosted AI agents and automation</text></g>
   </g>
 </g>
 <g transform="translate(760,40)" fill="none" stroke="#b6f23a" stroke-width="1.5" opacity=".55">

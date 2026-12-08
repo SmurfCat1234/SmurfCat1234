@@ -162,7 +162,7 @@ def activity_card(s):
 
 
 def repos_card(s):
-    items = sorted(s["repos"].items(), key=lambda kv: -sum(kv[1].values()))[:5]
+    items = sorted(s["repos"].items(), key=lambda kv: -sum(kv[1].values()))[:4]
     top = max((sum(v.values()) for _, v in items), default=1)
     bar_w = 396
     css = """  .bar { transform-box: fill-box; transform-origin: left; transform: scaleX(0);
@@ -170,7 +170,7 @@ def repos_card(s):
   @keyframes grow { to { transform: scaleX(1); } }"""
     body = []
     for i, (repo, st) in enumerate(items):
-        y = 64 + i * 34
+        y = 66 + i * 40
         total = sum(st.values())
         delay = 0.2 + i * 0.12
         x = 22
@@ -190,7 +190,7 @@ def repos_card(s):
             f'<rect x="22" y="{y + 7}" width="{bar_w}" height="7" rx="3.5" fill="#1c2616"/>'
             f'<g class="bar" style="animation-delay:{delay + 0.1:.2f}s">{"".join(segs)}</g>'
         )
-    ly = 64 + len(items) * 34 + 6
+    ly = 66 + len(items) * 40 + 4
     legend = (
         f'<g class="row" style="animation-delay:.9s">'
         f'<circle cx="26" cy="{ly - 4}" r="4" fill="{ACCENT}"/><text x="35" y="{ly}" class="sub">merged</text>'
@@ -203,10 +203,11 @@ def repos_card(s):
 
 def header():
     lines = [
-        "Rust · wgpu / Vulkan rendering",
-        "Performance work in a Second Life viewer",
-        "Inventory, networking and UI bug fixes",
-        "From \"it freezes sometimes\" to a repro",
+        "Rust · wgpu · Vulkan / Metal rendering",
+        "iOS, macOS and Android app development",
+        "Networking and UI bug fixes",
+        "LifeOS: Rust core, egui and Tauri front ends",
+        "Self-hosted AI agents and automation",
     ]
     char_w, period = 10.2, 4.0
     total = period * len(lines)
