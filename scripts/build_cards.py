@@ -205,7 +205,7 @@ def header():
     lines = [
         "Rust · wgpu · Vulkan rendering",
         "iOS, macOS and Android app development",
-        "Networking and UI bug fixes",
+        "Faster loading and a smoother UI",
         "LifeOS: Rust core, egui and Tauri front ends",
         "Self-hosted AI agents and automation",
     ]

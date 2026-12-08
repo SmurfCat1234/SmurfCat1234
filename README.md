@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="SmurfCat1234: Rust and wgpu rendering, iOS, macOS and Android app development, networking and UI bug fixes, LifeOS, self-hosted AI agents">
+  <img src="./assets/header.svg" width="100%" alt="SmurfCat1234: Rust and wgpu rendering, iOS, macOS and Android app development, faster loading and a smoother UI, LifeOS, self-hosted AI agents">
 </p>
 
 <p align="center">
@@ -27,19 +27,19 @@
 
 ## About
 
-Most of my time goes into [Aurora Viewer](https://github.com/Aurora-Viewer/Aurora-Viewer), an open-source 3D virtual-world client written in Rust with a wgpu renderer (Vulkan, OpenGL ES). I work on the parts users feel: frame time, long stalls, data that never finishes loading, and small UI bugs that make an app feel broken. Outside of that I build iOS, macOS and Android apps and websites.
+Lately most of my time goes into [Aurora Viewer](https://github.com/Aurora-Viewer/Aurora-Viewer), an open-source 3D virtual-world client written in Rust with a wgpu renderer (Vulkan, OpenGL ES). I work on the parts users feel: frame time, long stalls, data that never finishes loading, and small UI details that make an app feel unfinished. Outside of that I build iOS, macOS and Android apps and websites.
 
 **What I work on**
 
-- **Performance**: measure first, change one thing, measure again. One of my changes made cut-out grass and foliage up to 75 % cheaper on the GPU without changing a pixel of the image.
+- **Rendering performance**: alpha-masked (cut-out) grass and foliage were shaded once for every overlapping layer. I added a depth prepass so each pixel is shaded only once: grass got 75 % cheaper on the GPU and FPS went up by as much as 52 %, with a pixel-for-pixel identical image and a test that keeps it that way.
 - **Reliability**: loads that stall, requests that fail after a server handoff, freezes with very large data sets. I find where the state goes wrong and add the retry, the timeout or the missing check.
 - **Cross-platform builds**: Windows is my main machine; I also build and test on macOS, Linux, iOS and Android, including Android CI with lint and smoke tests.
-- **Upstream fixes**: when a bug lives in a library or in older code the project learns from, I send the fix there too, for example to [wgpu](https://github.com/gfx-rs/wgpu) (merged).
-- **Review and testing**: I review other contributors' pull requests, run them through CI on my fork, and write step-by-step QA checks for Windows, Linux and macOS.
+- **Fixing at the source**: when a bug comes from a dependency such as [wgpu](https://github.com/gfx-rs/wgpu), or from the older C++ code the project learns from, I report it or send the fix there as well, not only a workaround in the app.
+- **Review and QA**: I review other contributors' pull requests, rerun them on my own CI, and write test plans and small QA tools (scripted launchers, sample link catalogs, before/after captures) so a tester can check a change in a few minutes.
 
 **How I work**
 
-I start by turning a vague report like "it freezes sometimes" into steps anyone can reproduce. Then I find the cause, fix it, measure the result and write down how to test it, so a reviewer can check the claim instead of trusting it. I use AI coding agents (Claude Code, Codex, Cursor) every day, under written review rules: each change gets a real diff review, CI and a manual test before it goes in.
+I like to start from the user's side: a vague "it freezes sometimes" becomes a short list of steps that anyone can reproduce. From there I find the cause, keep the fix small, and back it with numbers or screenshots, so the result is easy to verify instead of something to take on trust. I write pull requests the same way: what changes for the user, how it was measured, and how to test it.
 
 **Also interested in**: running LLMs and agents locally, 3D content tools (Blender, Unity), and small Python data projects.
 
@@ -48,7 +48,6 @@ I start by turning a vague report like "it freezes sometimes" into steps anyone 
 | | Contribution | Where |
 |:-:|---|---|
 | ⚡ | [Cut-out grass and foliage up to 75 % cheaper on the GPU, up to +52 % FPS, same image](https://github.com/Aurora-Viewer/Aurora-Viewer/pull/5527) | Aurora Viewer · merged |
-| 🧩 | [Query Vulkan 1.2 descriptor-indexing features on devices that lack the extension name (Android emulator)](https://github.com/gfx-rs/wgpu/pull/11227) | gfx-rs/wgpu · merged |
 | 📦 | [Recover stalled loads and restore late login attachments](https://github.com/Aurora-Viewer/Aurora-Viewer/pull/3888) | Aurora Viewer · merged |
 | 🔁 | [Retry folder reads after a previous server returns 403](https://github.com/Aurora-Viewer/Aurora-Viewer/pull/5174) | Aurora Viewer · merged |
 | 🤖 | [Android: fix world rendering on OpenGL ES 3.0 / 3.1](https://github.com/OliveiraLands/Aurora-Viewer/pull/2) · [CI build, lint and smoke tests](https://github.com/OliveiraLands/Aurora-Viewer/pull/5) | Android build · in review |
