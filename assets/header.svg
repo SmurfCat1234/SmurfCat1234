@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="190" viewBox="0 0 900 190" role="img" aria-label="SmurfCat1234: Rust · wgpu / Vulkan rendering / Performance work in a Second Life viewer / Inventory, networking and UI bug fixes / From &quot;it freezes sometimes&quot; to a repro">
+<defs>
+  <linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#b6f23a"/><stop offset="1" stop-color="#6fd3a8"/></linearGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0v24" fill="none" stroke="#1b2418" stroke-width="1"/></pattern>
+  <radialGradient id="glow" cx="0.15" cy="0.2" r="0.7"><stop offset="0" stop-color="#b6f23a" stop-opacity=".16"/><stop offset="1" stop-color="#b6f23a" stop-opacity="0"/></radialGradient>
+</defs>
+<style>
+  .name { font: 700 44px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; fill: url(#g); }
+  .type { font: 500 17px ui-monospace,SFMono-Regular,Consolas,Menlo,monospace; fill: #e6edf3; }
+  .prompt { font: 700 17px ui-monospace,SFMono-Regular,Consolas,Menlo,monospace; fill: #b6f23a; }
+  .scan { animation: scan 6s linear infinite; }
+  @keyframes blink { 50% { opacity: 0 } }
+  @keyframes scan { from { transform: translateX(-200px) } to { transform: translateX(1100px) } }
+  .l0 { animation: k0 16.0s steps(1) infinite; }
+  .c0 { animation: w0 16.0s infinite; }
+  @keyframes k0 { 0% { opacity: 0 } 0.00% { opacity: 1 } 24.69% { opacity: 0 } }
+  @keyframes w0 { 0%, 0.00% { width: 0; animation-timing-function: steps(30, end) } 10.00%, 21.88% { width: 306.0px; animation-timing-function: ease-in } 24.69%, 100% { width: 0 } }
+  .l1 { animation: k1 16.0s steps(1) infinite; }
+  .c1 { animation: w1 16.0s infinite; }
+  @keyframes k1 { 0% { opacity: 0 } 25.00% { opacity: 1 } 49.69% { opacity: 0 } }
+  @keyframes w1 { 0%, 25.00% { width: 0; animation-timing-function: steps(40, end) } 35.00%, 46.88% { width: 408.0px; animation-timing-function: ease-in } 49.69%, 100% { width: 0 } }
+  .l2 { animation: k2 16.0s steps(1) infinite; }
+  .c2 { animation: w2 16.0s infinite; }
+  @keyframes k2 { 0% { opacity: 0 } 50.00% { opacity: 1 } 74.69% { opacity: 0 } }
+  @keyframes w2 { 0%, 50.00% { width: 0; animation-timing-function: steps(38, end) } 60.00%, 71.88% { width: 387.6px; animation-timing-function: ease-in } 74.69%, 100% { width: 0 } }
+  .l3 { animation: k3 16.0s steps(1) infinite; }
+  .c3 { animation: w3 16.0s infinite; }
+  @keyframes k3 { 0% { opacity: 0 } 75.00% { opacity: 1 } 99.69% { opacity: 0 } }
+  @keyframes w3 { 0%, 75.00% { width: 0; animation-timing-function: steps(38, end) } 85.00%, 96.88% { width: 387.6px; animation-timing-function: ease-in } 99.69%, 100% { width: 0 } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .l0 { opacity: 1 } .c0 { width: 900px } }
+</style>
+<rect width="900" height="190" rx="12" fill="#0d1117"/>
+<rect width="900" height="190" rx="12" fill="url(#grid)"/>
+<rect width="900" height="190" rx="12" fill="url(#glow)"/>
+<rect class="scan" x="0" y="0" width="160" height="2" fill="url(#g)" opacity=".7"/>
+<rect x="0.5" y="0.5" width="899" height="189" rx="12" fill="none" stroke="#3d4a2c"/>
+<text x="44" y="88" class="name">SmurfCat1234</text>
+<g transform="translate(44,134)">
+  <text x="0" y="0" class="prompt">&gt;</text>
+  <g transform="translate(22,0)">
+<g class="l0"><clipPath id="cp0"><rect class="c0" x="0" y="-20" height="30" width="0"/></clipPath><text clip-path="url(#cp0)" class="type" textLength="306.0" lengthAdjust="spacing">Rust · wgpu / Vulkan rendering</text></g>
+<g class="l1"><clipPath id="cp1"><rect class="c1" x="0" y="-20" height="30" width="0"/></clipPath><text clip-path="url(#cp1)" class="type" textLength="408.0" lengthAdjust="spacing">Performance work in a Second Life viewer</text></g>
+<g class="l2"><clipPath id="cp2"><rect class="c2" x="0" y="-20" height="30" width="0"/></clipPath><text clip-path="url(#cp2)" class="type" textLength="387.6" lengthAdjust="spacing">Inventory, networking and UI bug fixes</text></g>
+<g class="l3"><clipPath id="cp3"><rect class="c3" x="0" y="-20" height="30" width="0"/></clipPath><text clip-path="url(#cp3)" class="type" textLength="387.6" lengthAdjust="spacing">From &quot;it freezes sometimes&quot; to a repro</text></g>
+  </g>
+</g>
+<g transform="translate(760,40)" fill="none" stroke="#b6f23a" stroke-width="1.5" opacity=".55">
+  <path d="M10 10l-10 10 10 10M50 10l10 10-10 10M36 4L24 36"/>
+</g>
+</svg>
