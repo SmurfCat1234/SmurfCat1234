@@ -57,6 +57,7 @@ I like to start from the user's side: a vague "it freezes sometimes" becomes a s
 
 | | Project | Stack |
 |:-:|---|---|
+| 🔎 | **[codecite](https://github.com/SmurfCat1234/codecite)**: ask questions about a large codebase (wgpu, 360k lines of Rust) and get answers that cite `file:line`. Tested on 86 real bug reports fixed after the indexed snapshot: hybrid search puts a file from the real fix in the top 5 for 70 % of them, and the README breaks down the ones it misses | Rust · tree-sitter · tantivy · ONNX · LLMs |
 | 🗂️ | **LifeOS** (private): a personal planning app that treats goals, habits and tasks like a Git repository, with one shared Rust core and two front ends | Rust · egui · Tauri 2 · React · Tailwind |
 | 📱 | **iOS and macOS apps**: a consumer iOS app written by hand in Swift, built and tested in Xcode and the iOS Simulator; also helped get a Rust 3D client running on iPhone, iPad and Android | Swift · Xcode · Rust |
 | 🌐 | **Websites**: hand-written sites and web front ends, from landing pages to app dashboards | TypeScript · React · HTML / CSS |
