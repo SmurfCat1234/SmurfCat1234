@@ -5,7 +5,7 @@
 ## About
 
 - 🦀 Lately most of my time goes into [Aurora Viewer](https://github.com/Aurora-Viewer/Aurora-Viewer), an open-source 3D virtual-world client in Rust with a wgpu renderer: rendering performance, loading reliability and cross-platform builds.
-- ⚡ Made alpha-masked grass and foliage **75 % cheaper on the GPU** (up to **+52 % FPS**) with a depth prepass, pixel-for-pixel the same image.
+- 🎥 Building webcam and video motion tracking that turns a person's movement into avatar animation: a local MediaPipe worker, a take editor with trimming and joint repair, and one-step upload as a gesture with its soundtrack.
 - 🔎 Built [codecite](https://github.com/SmurfCat1234/codecite), a code search assistant that answers with `file:line` citations and is measured on real bug reports.
 - 📱 Also build iOS (Swift), macOS and Android apps and websites.
 - 🧪 Review other contributors' pull requests and write the test plans and small QA tools that go with them.
@@ -16,7 +16,7 @@
 
 **What I work on**
 
-- **Rendering performance**: alpha-masked (cut-out) grass and foliage were shaded once for every overlapping layer. I added a depth prepass so each pixel is shaded only once: grass got 75 % cheaper on the GPU and FPS went up by as much as 52 %, with a pixel-for-pixel identical image and a test that keeps it that way.
+- **Rendering performance**: I profile where GPU and CPU time goes, look for work that is drawn or shaded more often than needed, and make it cheaper without changing what users see.
 - **Reliability**: loads that stall, requests that fail after a server handoff, freezes with very large data sets. I find where the state goes wrong and add the retry, the timeout or the missing check.
 - **Cross-platform builds**: Windows is my main machine; I also build and test on macOS, Linux, iOS and Android, including Android CI with lint and smoke tests.
 - **Fixing at the source**: when a bug comes from a dependency such as [wgpu](https://github.com/gfx-rs/wgpu), or from the older C++ code the project learns from, I report it or send the fix there as well, not only a workaround in the app.
