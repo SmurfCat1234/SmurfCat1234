@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="80" viewBox="0 0 900 80" role="img" aria-label="">
+<defs><linearGradient id="f" x1="0" x2="1"><stop offset="0" stop-color="#b6f23a"/><stop offset="1" stop-color="#6fd3a8"/></linearGradient></defs>
+<style>
+  .w1 { animation: drift 9s ease-in-out infinite alternate; }
+  .w2 { animation: drift 13s ease-in-out infinite alternate-reverse; }
+  @keyframes drift { from { transform: translateX(-40px) } to { transform: translateX(0) } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<path class="w2" d="M-40 46 C 110 16, 260 70, 420 42 S 730 14, 940 40 V80 H-40Z" fill="url(#f)" opacity=".18"/>
+<path class="w1" d="M-40 58 C 140 30, 300 78, 470 54 S 760 30, 940 56 V80 H-40Z" fill="url(#f)" opacity=".35"/>
+</svg>

@@ -1,33 +1,18 @@
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="SmurfCat1234: Rust and wgpu rendering, iOS, macOS and Android app development, faster loading and a smoother UI, LifeOS, self-hosted AI agents">
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Rust-B7410E?style=for-the-badge&logo=rust&logoColor=white" alt="Rust">
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++">
-  <img src="https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white" alt="Swift">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python">
-  <img src="https://img.shields.io/badge/SQL-2B625F?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL">
-  <br>
-  <img src="https://img.shields.io/badge/Vulkan-AC162C?style=for-the-badge&logo=vulkan&logoColor=white" alt="Vulkan">
-  <img src="https://img.shields.io/badge/wgpu-2B2B2B?style=for-the-badge&logo=webgpu&logoColor=white" alt="wgpu">
-  <img src="https://img.shields.io/badge/OpenGL_ES-5586A4?style=for-the-badge&logo=opengl&logoColor=white" alt="OpenGL ES">
-  <img src="https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=macos&logoColor=white" alt="macOS">
-  <img src="https://img.shields.io/badge/iOS-1C1C1E?style=for-the-badge&logo=ios&logoColor=white" alt="iOS">
-  <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=black" alt="Android">
-  <br>
-  <img src="https://img.shields.io/badge/Tauri-24C8D8?style=for-the-badge&logo=tauri&logoColor=black" alt="Tauri">
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
-  <img src="https://img.shields.io/badge/Tailwind_CSS-0F172A?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind CSS">
-  <img src="https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white" alt="CMake">
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+  <img src="./assets/header.svg" width="100%" alt="SmurfCat1234, software engineer: Rust and wgpu rendering, iOS, macOS and Android apps, faster loading and a smoother UI, LifeOS, self-hosted AI agents">
 </p>
 
 ## About
 
-Lately most of my time goes into [Aurora Viewer](https://github.com/Aurora-Viewer/Aurora-Viewer), an open-source 3D virtual-world client written in Rust with a wgpu renderer (Vulkan, OpenGL ES). I work on the parts users feel: frame time, long stalls, data that never finishes loading, and small UI details that make an app feel unfinished. Outside of that I build iOS, macOS and Android apps and websites.
+- 🦀 Lately most of my time goes into [Aurora Viewer](https://github.com/Aurora-Viewer/Aurora-Viewer), an open-source 3D virtual-world client in Rust with a wgpu renderer: rendering performance, loading reliability and cross-platform builds.
+- ⚡ Made alpha-masked grass and foliage **75 % cheaper on the GPU** (up to **+52 % FPS**) with a depth prepass, pixel-for-pixel the same image.
+- 🔎 Built [codecite](https://github.com/SmurfCat1234/codecite), a code search assistant that answers with `file:line` citations and is measured on real bug reports.
+- 📱 Also build iOS (Swift), macOS and Android apps and websites.
+- 🧪 Review other contributors' pull requests and write the test plans and small QA tools that go with them.
+
+<details>
+<summary><b>More about what I work on and how</b></summary>
+<br>
 
 **What I work on**
 
@@ -43,7 +28,58 @@ I like to start from the user's side: a vague "it freezes sometimes" becomes a s
 
 **Also interested in**: running LLMs and agents locally, 3D content tools (Blender, Unity), and small Python data projects.
 
-## Selected work
+</details>
+
+## Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=rust,cpp,swift,ts,py,react,tailwind,tauri,apple,androidstudio,linux,cmake,githubactions,git,postgres&theme=dark&perline=15" alt="Rust, C++, Swift, TypeScript, Python, React, Tailwind, Tauri, Apple platforms, Android, Linux, CMake, GitHub Actions, Git, PostgreSQL">
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/wgpu-2B2B2B?style=flat-square&logo=webgpu&logoColor=white" alt="wgpu"> <img src="https://img.shields.io/badge/Vulkan-AC162C?style=flat-square&logo=vulkan&logoColor=white" alt="Vulkan"> <img src="https://img.shields.io/badge/OpenGL_ES-5586A4?style=flat-square&logo=opengl&logoColor=white" alt="OpenGL ES"> <img src="https://img.shields.io/badge/iOS-1C1C1E?style=flat-square&logo=ios&logoColor=white" alt="iOS"> <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android"> <img src="https://img.shields.io/badge/egui-3B4A2C?style=flat-square" alt="egui"> <img src="https://img.shields.io/badge/tree--sitter-3B4A2C?style=flat-square" alt="tree--sitter"> <img src="https://img.shields.io/badge/RAG_pipelines-3B4A2C?style=flat-square" alt="RAG pipelines"> <img src="https://img.shields.io/badge/GPU_profiling-3B4A2C?style=flat-square" alt="GPU profiling">
+</p>
+
+## Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>🔎 <a href="https://github.com/SmurfCat1234/codecite">codecite</a></h3>
+<a href="https://github.com/SmurfCat1234/codecite"><img src="https://img.shields.io/badge/code-13233A?style=flat-square&logo=github&logoColor=white" alt="code"></a>
+<p>Ask questions about a large codebase (wgpu, 360k lines of Rust) and get answers that cite <code>file:line</code>. Tested on 86 real bug reports fixed after the indexed snapshot: hybrid search puts a file from the real fix in the top 5 for 70 % of them, and the README explains the misses.</p>
+<sub>Rust · tree-sitter · tantivy · ONNX · LLMs</sub>
+</td>
+<td width="50%" valign="top">
+<h3>🗂️ LifeOS</h3>
+<img src="https://img.shields.io/badge/private-3B4A2C?style=flat-square" alt="private">
+<p>A personal planning app that treats goals, habits and tasks like a Git repository: one shared Rust core with two front ends, a native egui app and a Tauri 2 desktop app.</p>
+<sub>Rust · egui · Tauri 2 · React · Tailwind</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>📱 iOS and macOS apps</h3>
+
+<p>A consumer iOS app written by hand in Swift, built and tested in Xcode and the iOS Simulator. Also helped get a Rust 3D client running on iPhone, iPad and Android.</p>
+<sub>Swift · Xcode · Rust</sub>
+</td>
+<td width="50%" valign="top">
+<h3>🛰️ Self-hosted AI agents</h3>
+
+<p>Several agent profiles running on my own machine and a cloud VM, with Discord and Telegram bots, voice output and a web UI I use from my phone.</p>
+<sub>Hermes Agent · Linux VM · bot APIs</sub>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+<h3>🌐 Websites</h3>
+<p>Hand-written sites and web front ends, from landing pages to app dashboards.</p>
+<sub>TypeScript · React · HTML / CSS</sub>
+</td>
+</tr>
+</table>
+
+## Open-source contributions
 
 | | Contribution | Where |
 |:-:|---|---|
@@ -52,16 +88,6 @@ I like to start from the user's side: a vague "it freezes sometimes" becomes a s
 | 🔁 | [Retry folder reads after a previous server returns 403](https://github.com/Aurora-Viewer/Aurora-Viewer/pull/5174) | Aurora Viewer · merged |
 | 🤖 | [Android: fix world rendering on OpenGL ES 3.0 / 3.1](https://github.com/OliveiraLands/Aurora-Viewer/pull/2) · [CI build, lint and smoke tests](https://github.com/OliveiraLands/Aurora-Viewer/pull/5) | Android build · in review |
 | 🔍 | [Deduplicate overlapping inventory reads](https://github.com/FirestormViewer/phoenix-firestorm/pull/332) in the upstream C++ code | Firestorm · in review |
-
-## Side projects
-
-| | Project | Stack |
-|:-:|---|---|
-| 🔎 | **[codecite](https://github.com/SmurfCat1234/codecite)**: ask questions about a large codebase (wgpu, 360k lines of Rust) and get answers that cite `file:line`. Tested on 86 real bug reports fixed after the indexed snapshot: hybrid search puts a file from the real fix in the top 5 for 70 % of them, and the README breaks down the ones it misses | Rust · tree-sitter · tantivy · ONNX · LLMs |
-| 🗂️ | **LifeOS** (private): a personal planning app that treats goals, habits and tasks like a Git repository, with one shared Rust core and two front ends | Rust · egui · Tauri 2 · React · Tailwind |
-| 📱 | **iOS and macOS apps**: a consumer iOS app written by hand in Swift, built and tested in Xcode and the iOS Simulator; also helped get a Rust 3D client running on iPhone, iPad and Android | Swift · Xcode · Rust |
-| 🌐 | **Websites**: hand-written sites and web front ends, from landing pages to app dashboards | TypeScript · React · HTML / CSS |
-| 🛰️ | **Self-hosted AI agents**: I set up and run several agent profiles on my own machine and a cloud VM, with Discord and Telegram bots, voice output and a web UI for my phone | Hermes Agent · Linux VM · bot APIs |
 
 <details>
 <summary><b>Also in progress</b></summary>
@@ -80,11 +106,15 @@ I like to start from the user's side: a vague "it freezes sometimes" becomes a s
   <img src="./assets/repos.svg" width="49%" alt="Pull requests per upstream repository">
 </p>
 
-<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/snake.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/snake-light.svg">
   <img src="./assets/snake.svg" width="100%" alt="Contribution graph animation">
-</p>
+</picture>
 
 <sub>The cards are rebuilt every day by a GitHub Action in this repository from public data.</sub>
+
+<p align="center"><img src="./assets/footer.svg" width="100%" alt=""></p>
 
 <!--
 ## Contact

@@ -8,6 +8,7 @@
   .name { font: 700 44px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; fill: url(#g); }
   .type { font: 500 17px ui-monospace,SFMono-Regular,Consolas,Menlo,monospace; fill: #e6edf3; }
   .prompt { font: 700 17px ui-monospace,SFMono-Regular,Consolas,Menlo,monospace; fill: #b6f23a; }
+  .tag { font: 600 12px ui-monospace,SFMono-Regular,Consolas,Menlo,monospace; fill: #8b949e; letter-spacing: 2px; }
   .scan { animation: scan 6s linear infinite; }
   @keyframes blink { 50% { opacity: 0 } }
   @keyframes scan { from { transform: translateX(-200px) } to { transform: translateX(1100px) } }
@@ -38,8 +39,9 @@
 <rect width="900" height="190" rx="12" fill="url(#glow)"/>
 <rect class="scan" x="0" y="0" width="160" height="2" fill="url(#g)" opacity=".7"/>
 <rect x="0.5" y="0.5" width="899" height="189" rx="12" fill="none" stroke="#3d4a2c"/>
-<text x="44" y="88" class="name">SmurfCat1234</text>
-<g transform="translate(44,134)">
+<text x="44" y="82" class="name">SmurfCat1234</text>
+<text x="46" y="110" class="tag">SOFTWARE ENGINEER · RENDERING · PERFORMANCE · AI TOOLING</text>
+<g transform="translate(44,148)">
   <text x="0" y="0" class="prompt">&gt;</text>
   <g transform="translate(22,0)">
 <g class="l0"><clipPath id="cp0"><rect class="c0" x="0" y="-20" height="30" width="0"/></clipPath><text clip-path="url(#cp0)" class="type" textLength="306.0" lengthAdjust="spacing">Rust · wgpu · Vulkan rendering</text></g>

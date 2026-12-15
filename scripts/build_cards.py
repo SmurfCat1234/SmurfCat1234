@@ -241,6 +241,7 @@ def header():
   .name {{ font: 700 44px {SANS}; fill: url(#g); }}
   .type {{ font: 500 17px {MONO}; fill: {TEXT}; }}
   .prompt {{ font: 700 17px {MONO}; fill: {ACCENT}; }}
+  .tag {{ font: 600 12px {MONO}; fill: {MUTED}; letter-spacing: 2px; }}
   .scan {{ animation: scan 6s linear infinite; }}
   @keyframes blink {{ 50% {{ opacity: 0 }} }}
   @keyframes scan {{ from {{ transform: translateX(-200px) }} to {{ transform: translateX(1100px) }} }}
@@ -252,8 +253,9 @@ def header():
 <rect width="900" height="190" rx="12" fill="url(#glow)"/>
 <rect class="scan" x="0" y="0" width="160" height="2" fill="url(#g)" opacity=".7"/>
 <rect x="0.5" y="0.5" width="899" height="189" rx="12" fill="none" stroke="{BORDER}"/>
-<text x="44" y="88" class="name">{USER}</text>
-<g transform="translate(44,134)">
+<text x="44" y="82" class="name">{USER}</text>
+<text x="46" y="110" class="tag">SOFTWARE ENGINEER · RENDERING · PERFORMANCE · AI TOOLING</text>
+<g transform="translate(44,148)">
   <text x="0" y="0" class="prompt">&gt;</text>
   <g transform="translate(22,0)">
 {chr(10).join(texts)}
@@ -266,10 +268,26 @@ def header():
 """
 
 
+def footer():
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="900" height="80" viewBox="0 0 900 80" role="img" aria-label="">
+<defs><linearGradient id="f" x1="0" x2="1"><stop offset="0" stop-color="{ACCENT}"/><stop offset="1" stop-color="{ACCENT_2}"/></linearGradient></defs>
+<style>
+  .w1 {{ animation: drift 9s ease-in-out infinite alternate; }}
+  .w2 {{ animation: drift 13s ease-in-out infinite alternate-reverse; }}
+  @keyframes drift {{ from {{ transform: translateX(-40px) }} to {{ transform: translateX(0) }} }}
+  @media (prefers-reduced-motion: reduce) {{ * {{ animation: none !important; }} }}
+</style>
+<path class="w2" d="M-40 46 C 110 16, 260 70, 420 42 S 730 14, 940 40 V80 H-40Z" fill="url(#f)" opacity=".18"/>
+<path class="w1" d="M-40 58 C 140 30, 300 78, 470 54 S 760 30, 940 56 V80 H-40Z" fill="url(#f)" opacity=".35"/>
+</svg>
+"""
+
+
 def main():
     OUT.mkdir(exist_ok=True)
     stats = collect()
     (OUT / "header.svg").write_text(header(), encoding="utf-8")
+    (OUT / "footer.svg").write_text(footer(), encoding="utf-8")
     (OUT / "activity.svg").write_text(activity_card(stats), encoding="utf-8")
     (OUT / "repos.svg").write_text(repos_card(stats), encoding="utf-8")
     print(json.dumps({k: v for k, v in stats.items() if k != "repos"}, indent=2))
