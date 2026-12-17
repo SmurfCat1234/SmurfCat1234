@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="324" height="364" viewBox="0 0 324 364" role="img" aria-label="Pull requests per upstream project, with merged and open counts">
+<defs>
+  <linearGradient id="bar" x1="0" x2="1"><stop offset="0" stop-color="#b6f23a"/><stop offset="1" stop-color="#6fd3a8"/></linearGradient>
+  <radialGradient id="gl" cx="0.1" cy="0" r="0.9"><stop offset="0" stop-color="#b6f23a" stop-opacity=".12"/><stop offset="1" stop-color="#b6f23a" stop-opacity="0"/></radialGradient>
+</defs>
+<style>
+  .k { font: 600 10px ui-monospace,SFMono-Regular,Consolas,Menlo,monospace; fill: #8b949e; letter-spacing: 1.5px; }
+  .big { font: 800 44px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; fill: url(#bar); }
+  .h { font: 700 30px ui-monospace,SFMono-Regular,Consolas,Menlo,monospace; fill: #e6edf3; }
+  .h2 { font: 700 17px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; fill: #e6edf3; }
+  .p { font: 400 13px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; fill: #e6edf3; }
+  .m { font: 400 11.5px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; fill: #8b949e; }
+  .n { font: 700 17px ui-monospace,SFMono-Regular,Consolas,Menlo,monospace; fill: #e6edf3; }
+  .na { font: 700 17px ui-monospace,SFMono-Regular,Consolas,Menlo,monospace; fill: #b6f23a; }
+  .add { font: 600 12px ui-monospace,SFMono-Regular,Consolas,Menlo,monospace; fill: #3fb950; }
+  .del { font: 600 12px ui-monospace,SFMono-Regular,Consolas,Menlo,monospace; fill: #f85149; }
+  .row { opacity: 0; animation: rise .6s ease-out forwards; }
+  .bar { transform-box: fill-box; transform-origin: left; transform: scaleX(0); animation: grow 1.1s cubic-bezier(.2,.8,.2,1) forwards; }
+  .cur { animation: blink 1s steps(1) infinite; }
+  @keyframes rise { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+  @keyframes grow { to { transform: scaleX(1); } }
+  @keyframes blink { 50% { opacity: 0 } }
+  @media (prefers-reduced-motion: reduce) { .row, .bar, .cur { animation: none; opacity: 1; transform: none; } }
+
+</style>
+<rect x="0.5" y="0.5" width="323" height="363" rx="12" fill="#111a0f" stroke="#3d4a2c"/>
+<rect x="0.5" y="0.5" width="323" height="363" rx="12" fill="url(#gl)"/>
+<text x="22" y="32" class="k">WHERE THEY GO</text>
+<g class="row" style="animation-delay:0.15s"><text x="22" y="64" class="p" style="font-weight:600">Aurora-Viewer</text><text x="22" y="80" class="m">★ 196</text><text x="302" y="64" class="na" text-anchor="end" style="font-size:14px">14</text><text x="302" y="80" class="m" text-anchor="end">65 open</text><rect x="70" y="73" width="174" height="5" rx="2.5" fill="#1c2616"/></g><rect class="bar" style="animation-delay:0.25s" x="70" y="73" width="174.0" height="5" rx="2.5" fill="url(#bar)"/>
+<g class="row" style="animation-delay:0.23s"><text x="22" y="108" class="p" style="font-weight:600">gfx-rs/wgpu</text><text x="22" y="124" class="m">★ 18.8k</text><text x="302" y="108" class="na" text-anchor="end" style="font-size:14px">1</text><text x="302" y="124" class="m" text-anchor="end">0 open</text><rect x="70" y="117" width="174" height="5" rx="2.5" fill="#1c2616"/></g><rect class="bar" style="animation-delay:0.33s" x="70" y="117" width="3.0" height="5" rx="2.5" fill="url(#bar)"/>
+<g class="row" style="animation-delay:0.31s"><text x="22" y="152" class="p" style="font-weight:600">OliveiraLands/Aurora-View…</text><text x="22" y="168" class="m">★ 3</text><text x="302" y="152" class="na" text-anchor="end" style="font-size:14px">0</text><text x="302" y="168" class="m" text-anchor="end">6 open</text><rect x="70" y="161" width="174" height="5" rx="2.5" fill="#1c2616"/></g><rect class="bar" style="animation-delay:0.41s" x="70" y="161" width="13.2" height="5" rx="2.5" fill="url(#bar)"/>
+<g class="row" style="animation-delay:0.39s"><text x="22" y="196" class="p" style="font-weight:600">uutils/coreutils</text><text x="22" y="212" class="m">★ 24.5k</text><text x="302" y="196" class="na" text-anchor="end" style="font-size:14px">0</text><text x="302" y="212" class="m" text-anchor="end">2 open</text><rect x="70" y="205" width="174" height="5" rx="2.5" fill="#1c2616"/></g><rect class="bar" style="animation-delay:0.49s" x="70" y="205" width="4.4" height="5" rx="2.5" fill="url(#bar)"/>
+<g class="row" style="animation-delay:0.47s"><text x="22" y="240" class="p" style="font-weight:600">Aurora-Viewer/wgpu</text><text x="22" y="256" class="m">★ 1</text><text x="302" y="240" class="na" text-anchor="end" style="font-size:14px">0</text><text x="302" y="256" class="m" text-anchor="end">2 open</text><rect x="70" y="249" width="174" height="5" rx="2.5" fill="#1c2616"/></g><rect class="bar" style="animation-delay:0.57s" x="70" y="249" width="4.4" height="5" rx="2.5" fill="url(#bar)"/>
+<g class="row" style="animation-delay:0.55s"><text x="22" y="284" class="p" style="font-weight:600">FirestormViewer/phoenix-f…</text><text x="22" y="300" class="m">★ 130</text><text x="302" y="284" class="na" text-anchor="end" style="font-size:14px">0</text><text x="302" y="300" class="m" text-anchor="end">1 open</text><rect x="70" y="293" width="174" height="5" rx="2.5" fill="#1c2616"/></g><rect class="bar" style="animation-delay:0.65s" x="70" y="293" width="3.0" height="5" rx="2.5" fill="url(#bar)"/>
+</svg>

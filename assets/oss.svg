@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="192" viewBox="0 0 880 192" role="img" aria-label="15 pull requests merged upstream into projects with 19k combined stars">
+<defs>
+  <linearGradient id="bar" x1="0" x2="1"><stop offset="0" stop-color="#b6f23a"/><stop offset="1" stop-color="#6fd3a8"/></linearGradient>
+  <radialGradient id="gl" cx="0.1" cy="0" r="0.9"><stop offset="0" stop-color="#b6f23a" stop-opacity=".12"/><stop offset="1" stop-color="#b6f23a" stop-opacity="0"/></radialGradient>
+</defs>
+<style>
+  .k { font: 600 10px ui-monospace,SFMono-Regular,Consolas,Menlo,monospace; fill: #8b949e; letter-spacing: 1.5px; }
+  .big { font: 800 44px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; fill: url(#bar); }
+  .h { font: 700 30px ui-monospace,SFMono-Regular,Consolas,Menlo,monospace; fill: #e6edf3; }
+  .h2 { font: 700 17px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; fill: #e6edf3; }
+  .p { font: 400 13px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; fill: #e6edf3; }
+  .m { font: 400 11.5px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; fill: #8b949e; }
+  .n { font: 700 17px ui-monospace,SFMono-Regular,Consolas,Menlo,monospace; fill: #e6edf3; }
+  .na { font: 700 17px ui-monospace,SFMono-Regular,Consolas,Menlo,monospace; fill: #b6f23a; }
+  .add { font: 600 12px ui-monospace,SFMono-Regular,Consolas,Menlo,monospace; fill: #3fb950; }
+  .del { font: 600 12px ui-monospace,SFMono-Regular,Consolas,Menlo,monospace; fill: #f85149; }
+  .row { opacity: 0; animation: rise .6s ease-out forwards; }
+  .bar { transform-box: fill-box; transform-origin: left; transform: scaleX(0); animation: grow 1.1s cubic-bezier(.2,.8,.2,1) forwards; }
+  .cur { animation: blink 1s steps(1) infinite; }
+  @keyframes rise { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+  @keyframes grow { to { transform: scaleX(1); } }
+  @keyframes blink { 50% { opacity: 0 } }
+  @media (prefers-reduced-motion: reduce) { .row, .bar, .cur { animation: none; opacity: 1; transform: none; } }
+
+</style>
+<rect x="0.5" y="0.5" width="879" height="191" rx="12" fill="#111a0f" stroke="#3d4a2c"/>
+<rect x="0.5" y="0.5" width="879" height="191" rx="12" fill="url(#gl)"/>
+<circle cx="32" cy="30" r="4" fill="#3fb950"><animate attributeName="opacity" values="1;.3;1" dur="2s" repeatCount="indefinite"/></circle>
+<text x="44" y="34" class="k">OPEN SOURCE · LIVE FROM GITHUB</text>
+<text x="852" y="34" class="m" text-anchor="end">updated 17 Dec 2026</text>
+<text x="28" y="96" class="big">15</text>
+<text x="106" y="78" class="h2">pull requests merged upstream</text>
+<text x="106" y="98" class="m">into 2 projects with <tspan style="fill:#e6edf3;font-weight:700">19k</tspan> combined GitHub stars</text>
+<line x1="28" x2="852" y1="124" y2="124" stroke="#3d4a2c"/>
+<g class="row" style="animation-delay:0.20s"><text x="28.0" y="152" class="p"><tspan class="add">+6,486</tspan> <tspan class="del">−888</tspan></text><text x="28.0" y="172" class="m">lines changed in merged PRs</text></g>
+<g class="row" style="animation-delay:0.30s"><text x="234.0" y="152" class="n">95</text><text x="234.0" y="172" class="m">upstream pull requests</text></g>
+<g class="row" style="animation-delay:0.40s"><text x="440.0" y="152" class="n">15</text><text x="440.0" y="172" class="m">merged in the last 90 days</text></g>
+<g class="row" style="animation-delay:0.50s"><text x="646.0" y="152" class="na">77</text><text x="646.0" y="172" class="m">in review right now</text></g>
+</svg>

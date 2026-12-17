@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="364" viewBox="0 0 540 364" role="img" aria-label="Latest upstream pull requests with size and status">
+<defs>
+  <linearGradient id="bar" x1="0" x2="1"><stop offset="0" stop-color="#b6f23a"/><stop offset="1" stop-color="#6fd3a8"/></linearGradient>
+  <radialGradient id="gl" cx="0.1" cy="0" r="0.9"><stop offset="0" stop-color="#b6f23a" stop-opacity=".12"/><stop offset="1" stop-color="#b6f23a" stop-opacity="0"/></radialGradient>
+</defs>
+<style>
+  .k { font: 600 10px ui-monospace,SFMono-Regular,Consolas,Menlo,monospace; fill: #8b949e; letter-spacing: 1.5px; }
+  .big { font: 800 44px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; fill: url(#bar); }
+  .h { font: 700 30px ui-monospace,SFMono-Regular,Consolas,Menlo,monospace; fill: #e6edf3; }
+  .h2 { font: 700 17px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; fill: #e6edf3; }
+  .p { font: 400 13px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; fill: #e6edf3; }
+  .m { font: 400 11.5px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; fill: #8b949e; }
+  .n { font: 700 17px ui-monospace,SFMono-Regular,Consolas,Menlo,monospace; fill: #e6edf3; }
+  .na { font: 700 17px ui-monospace,SFMono-Regular,Consolas,Menlo,monospace; fill: #b6f23a; }
+  .add { font: 600 12px ui-monospace,SFMono-Regular,Consolas,Menlo,monospace; fill: #3fb950; }
+  .del { font: 600 12px ui-monospace,SFMono-Regular,Consolas,Menlo,monospace; fill: #f85149; }
+  .row { opacity: 0; animation: rise .6s ease-out forwards; }
+  .bar { transform-box: fill-box; transform-origin: left; transform: scaleX(0); animation: grow 1.1s cubic-bezier(.2,.8,.2,1) forwards; }
+  .cur { animation: blink 1s steps(1) infinite; }
+  @keyframes rise { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+  @keyframes grow { to { transform: scaleX(1); } }
+  @keyframes blink { 50% { opacity: 0 } }
+  @media (prefers-reduced-motion: reduce) { .row, .bar, .cur { animation: none; opacity: 1; transform: none; } }
+
+</style>
+<rect x="0.5" y="0.5" width="539" height="363" rx="12" fill="#111a0f" stroke="#3d4a2c"/>
+<rect x="0.5" y="0.5" width="539" height="363" rx="12" fill="url(#gl)"/>
+<text x="22" y="32" class="k">LATEST PULL REQUESTS</text>
+<text x="518" y="32" class="m" text-anchor="end">all of them ↗</text>
+<g class="row" style="animation-delay:0.15s"><rect x="22" y="49" width="14" height="14" rx="3" fill="none" stroke="#d29922" stroke-width="1.4"/><text x="46" y="62" class="p" style="font-weight:600">feat(ui): command palette: search commands, saved places…</text><text x="46" y="79" class="m">Aurora-Viewer/Aurora-Viewer · 16 Dec · </text><text x="283.9" y="79"><tspan class="add" style="font-size:11px">+832</tspan> <tspan class="del" style="font-size:11px">−28</tspan></text><rect x="442" y="50" width="76" height="18" rx="9" fill="#d29922" fill-opacity=".14" stroke="#d29922" stroke-opacity=".5"/><text x="480" y="63" class="m" text-anchor="middle" style="fill:#d29922;font-weight:600;font-size:10.5px">In review</text></g>
+<g class="row" style="animation-delay:0.23s"><rect x="22" y="93" width="14" height="14" rx="3" fill="none" stroke="#d29922" stroke-width="1.4"/><text x="46" y="106" class="p" style="font-weight:600">fix(ui): Ctrl+F over the world opens Search with Conversa…</text><text x="46" y="123" class="m">Aurora-Viewer/Aurora-Viewer · 16 Dec · </text><text x="283.9" y="123"><tspan class="add" style="font-size:11px">+294</tspan> <tspan class="del" style="font-size:11px">−24</tspan></text><rect x="442" y="94" width="76" height="18" rx="9" fill="#d29922" fill-opacity=".14" stroke="#d29922" stroke-opacity=".5"/><text x="480" y="107" class="m" text-anchor="middle" style="fill:#d29922;font-weight:600;font-size:10.5px">In review</text></g>
+<g class="row" style="animation-delay:0.31s"><rect x="22" y="137" width="14" height="14" rx="3" fill="none" stroke="#d29922" stroke-width="1.4"/><text x="46" y="150" class="p" style="font-weight:600">fix(inventory): identify unread Marketplace Listings in t…</text><text x="46" y="167" class="m">Aurora-Viewer/Aurora-Viewer · 15 Dec · </text><text x="283.9" y="167"><tspan class="add" style="font-size:11px">+97</tspan> <tspan class="del" style="font-size:11px">−4</tspan></text><rect x="442" y="138" width="76" height="18" rx="9" fill="#d29922" fill-opacity=".14" stroke="#d29922" stroke-opacity=".5"/><text x="480" y="151" class="m" text-anchor="middle" style="fill:#d29922;font-weight:600;font-size:10.5px">In review</text></g>
+<g class="row" style="animation-delay:0.39s"><rect x="22" y="181" width="14" height="14" rx="3" fill="none" stroke="#d29922" stroke-width="1.4"/><text x="46" y="194" class="p" style="font-weight:600">perf(inventory): pace the first AIS requests and share ov…</text><text x="46" y="211" class="m">Aurora-Viewer/Aurora-Viewer · 15 Dec · </text><text x="283.9" y="211"><tspan class="add" style="font-size:11px">+297</tspan> <tspan class="del" style="font-size:11px">−4</tspan></text><rect x="442" y="182" width="76" height="18" rx="9" fill="#d29922" fill-opacity=".14" stroke="#d29922" stroke-opacity=".5"/><text x="480" y="195" class="m" text-anchor="middle" style="fill:#d29922;font-weight:600;font-size:10.5px">In review</text></g>
+<g class="row" style="animation-delay:0.47s"><rect x="22" y="225" width="14" height="14" rx="3" fill="none" stroke="#d29922" stroke-width="1.4"/><text x="46" y="238" class="p" style="font-weight:600">ptx: reject --gap-size/--width above isize::MAX</text><text x="46" y="255" class="m">uutils/coreutils · 15 Dec · </text><text x="216.79999999999998" y="255"><tspan class="add" style="font-size:11px">+11</tspan> <tspan class="del" style="font-size:11px">−1</tspan></text><rect x="442" y="226" width="76" height="18" rx="9" fill="#d29922" fill-opacity=".14" stroke="#d29922" stroke-opacity=".5"/><text x="480" y="239" class="m" text-anchor="middle" style="fill:#d29922;font-weight:600;font-size:10.5px">In review</text></g>
+<g class="row" style="animation-delay:0.55s"><rect x="22" y="269" width="14" height="14" rx="3" fill="none" stroke="#d29922" stroke-width="1.4"/><text x="46" y="282" class="p" style="font-weight:600">od: reject --traditional labels past i64::MAX like GNU</text><text x="46" y="299" class="m">uutils/coreutils · 15 Dec · </text><text x="216.79999999999998" y="299"><tspan class="add" style="font-size:11px">+228</tspan> <tspan class="del" style="font-size:11px">−46</tspan></text><rect x="442" y="270" width="76" height="18" rx="9" fill="#d29922" fill-opacity=".14" stroke="#d29922" stroke-opacity=".5"/><text x="480" y="283" class="m" text-anchor="middle" style="fill:#d29922;font-weight:600;font-size:10.5px">In review</text></g>
+<g class="row" style="animation-delay:0.63s"><rect x="22" y="313" width="14" height="14" rx="3" fill="none" stroke="#d29922" stroke-width="1.4"/><text x="46" y="326" class="p" style="font-weight:600">feat(inventory): add a visible Retry loading action</text><text x="46" y="343" class="m">Aurora-Viewer/Aurora-Viewer · 15 Dec · </text><text x="283.9" y="343"><tspan class="add" style="font-size:11px">+452</tspan> <tspan class="del" style="font-size:11px">−33</tspan></text><rect x="442" y="314" width="76" height="18" rx="9" fill="#d29922" fill-opacity=".14" stroke="#d29922" stroke-opacity=".5"/><text x="480" y="327" class="m" text-anchor="middle" style="fill:#d29922;font-weight:600;font-size:10.5px">In review</text></g>
+</svg>

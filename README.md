@@ -41,6 +41,10 @@ I like to start from the user's side: a vague "it freezes sometimes" becomes a s
 
 ## Projects
 
+<p align="center">
+  <a href="https://github.com/SmurfCat1234/codecite"><img src="./assets/codecite.svg" width="100%" alt="codecite: ask questions about a large codebase and get answers that cite file:line. Hybrid search finds a file from the real fix in the top 5 for 70 % of 86 real bug reports."></a>
+</p>
+
 <table>
 <tr>
 <td width="50%" valign="top">
@@ -81,29 +85,34 @@ I like to start from the user's side: a vague "it freezes sometimes" becomes a s
 
 ## Open-source contributions
 
-| | Contribution | Where |
-|:-:|---|---|
-| ⚡ | [Cut-out grass and foliage up to 75 % cheaper on the GPU, up to +52 % FPS, same image](https://github.com/Aurora-Viewer/Aurora-Viewer/pull/5527) | Aurora Viewer · merged |
-| 📦 | [Recover stalled loads and restore late login attachments](https://github.com/Aurora-Viewer/Aurora-Viewer/pull/3888) | Aurora Viewer · merged |
-| 🔁 | [Retry folder reads after a previous server returns 403](https://github.com/Aurora-Viewer/Aurora-Viewer/pull/5174) | Aurora Viewer · merged |
-| 🤖 | [Android: fix world rendering on OpenGL ES 3.0 / 3.1](https://github.com/OliveiraLands/Aurora-Viewer/pull/2) · [CI build, lint and smoke tests](https://github.com/OliveiraLands/Aurora-Viewer/pull/5) | Android build · in review |
-| 🔍 | [Deduplicate overlapping inventory reads](https://github.com/FirestormViewer/phoenix-firestorm/pull/332) in the upstream C++ code | Firestorm · in review |
+| | Area | Changes | Status |
+|:-:|---|---|---|
+| ⚡ | **Performance** | [Cut-out grass and foliage up to 75 % cheaper on the GPU, same image](https://github.com/Aurora-Viewer/Aurora-Viewer/pull/5527) · [Inventory window updates in place instead of rebuilding](https://github.com/Aurora-Viewer/Aurora-Viewer/pull/6099) · [Outfit changes stop rescanning a large inventory](https://github.com/Aurora-Viewer/Aurora-Viewer/pull/6147) · [Fewer frame stalls in Places](https://github.com/Aurora-Viewer/Aurora-Viewer/pull/5749) | merged |
+| 🧷 | **Reliability** | [No freeze when wearing attachments with a large inventory](https://github.com/Aurora-Viewer/Aurora-Viewer/pull/6080) · [Worn attachments kept while outfit data loads](https://github.com/Aurora-Viewer/Aurora-Viewer/pull/6101) · [Stalled loads recover](https://github.com/Aurora-Viewer/Aurora-Viewer/pull/3888) · [Folder reads retried after a 403](https://github.com/Aurora-Viewer/Aurora-Viewer/pull/5174) | merged |
+| 🖥️ | **Rendering** | [Vsync off no longer capped at the screen rate under Streamline](https://github.com/Aurora-Viewer/Aurora-Viewer/pull/5495) | merged |
+| 🤖 | **Android** | [World rendering on OpenGL ES 3.0 / 3.1](https://github.com/OliveiraLands/Aurora-Viewer/pull/2) · [CI build, lint and smoke tests](https://github.com/OliveiraLands/Aurora-Viewer/pull/5) | in review |
+| 🔍 | **Upstream C++** | [Deduplicate overlapping inventory reads](https://github.com/FirestormViewer/phoenix-firestorm/pull/332) (Firestorm) | in review |
 
 <details>
 <summary><b>Also in progress</b></summary>
 <br>
 
+- [Webcam and video motion tracking that turns movement into avatar animation](https://github.com/Aurora-Viewer/Aurora-Viewer/pull/5066)
+- [Media link previews and inline playback in chat](https://github.com/Aurora-Viewer/Aurora-Viewer/pull/5045)
 - Ray tracing that no longer drops to 5 fps while heavy avatars load (avatar rebuilds 12 → 1)
 - Built-in video recording, 9:16 portrait mode and GPU-accelerated 4K/8K capture
-- Chat improvements: link previews, inline media and per-site trust controls
 
 </details>
 
 ## GitHub activity
 
 <p align="center">
-  <img src="./assets/activity.svg" width="49%" alt="Open-source activity: pull requests merged upstream, in review, issues and contributions">
-  <img src="./assets/repos.svg" width="49%" alt="Pull requests per upstream repository">
+  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3ASmurfCat1234+-user%3ASmurfCat1234&type=pullrequests"><img src="./assets/oss.svg" width="100%" alt="Open source, live from GitHub: pull requests merged upstream, combined stars of those projects, lines changed, recent pace and pull requests in review"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/search?q=is%3Apr+author%3ASmurfCat1234+-user%3ASmurfCat1234&type=pullrequests&s=created&o=desc"><img src="./assets/latest-prs.svg" width="61.5%" alt="Latest upstream pull requests with size and status"></a>
+  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3ASmurfCat1234+-user%3ASmurfCat1234&type=pullrequests"><img src="./assets/merged-into.svg" width="36.5%" alt="Pull requests per upstream project"></a>
 </p>
 
 <picture>
