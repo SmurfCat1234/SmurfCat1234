@@ -2,14 +2,9 @@
   <img src="./assets/header.svg" width="100%" alt="SmurfCat1234, software engineer: Rust and wgpu rendering, iOS, macOS and Android apps, faster loading and a smoother UI, LifeOS, self-hosted AI agents">
 </p>
 
-## [Compare AI coding models](https://smurfcat1234.github.io/model-cost-guide/)
-
-I built this tool to see how much extra reasoning costs and when it improves coding scores. Compare Claude, GPT, and Gemini side by side, check API prices, and explore subscription limits.
-
-**[Open the comparison](https://smurfcat1234.github.io/model-cost-guide/)** · [Try a $1 limit per attempt](https://smurfcat1234.github.io/model-cost-guide/?test=frontier&view=limit&limit=1#compare) · [Source code](https://github.com/SmurfCat1234/model-cost-guide)
-
 ## About
 
+- 📊 I built [Model Cost Guide](https://smurfcat1234.github.io/model-cost-guide/) to see when paying for more reasoning improves coding scores across Claude, GPT, and Gemini.
 - 🦀 Lately most of my time goes into [Aurora Viewer](https://github.com/Aurora-Viewer/Aurora-Viewer), an open-source 3D virtual-world client in Rust with a wgpu renderer: rendering performance, loading reliability and cross-platform builds.
 - 🎥 Building webcam and video motion tracking that turns a person's movement into avatar animation: a local MediaPipe worker, a take editor with trimming and joint repair, and one-step upload as a gesture with its soundtrack.
 - 🔎 Built [codecite](https://github.com/SmurfCat1234/codecite), a code search assistant that answers with `file:line` citations and is measured on real bug reports.
@@ -48,10 +43,19 @@ I like to start from the user's side: a vague "it freezes sometimes" becomes a s
 ## Projects
 
 <p align="center">
-  <a href="https://github.com/SmurfCat1234/codecite"><img src="./assets/codecite.svg" width="100%" alt="codecite: ask questions about a large codebase and get answers that cite file:line. Hybrid search finds a file from the real fix in the top 5 for 70 % of 86 real bug reports."></a>
+  <a href="https://smurfcat1234.github.io/model-cost-guide/"><img src="./assets/model-cost-guide.svg" width="100%" alt="Open Model Cost Guide. Compare FrontierCode 2.0 scores and cost per attempt for Opus, Sonnet, GPT, and Gemini at Medium effort."></a>
 </p>
 
 <table>
+<tr>
+<td colspan="2" valign="top">
+<h3>📊 <a href="https://smurfcat1234.github.io/model-cost-guide/">Model Cost Guide</a></h3>
+<a href="https://smurfcat1234.github.io/model-cost-guide/"><img src="https://img.shields.io/badge/open_site-b6f23a?style=flat-square" alt="Open site"></a>
+<a href="https://github.com/SmurfCat1234/model-cost-guide"><img src="https://img.shields.io/badge/code-13233A?style=flat-square&logo=github&logoColor=white" alt="Source code"></a>
+<p><a href="https://smurfcat1234.github.io/model-cost-guide/?test=frontier&amp;view=limit&amp;limit=1#compare">Which models score highest under $1 per attempt?</a> Set a budget, change the reasoning effort, and share a side-by-side comparison.</p>
+<sub><a href="https://smurfcat1234.github.io/model-cost-guide/#api">API cost calculator</a> · <a href="https://smurfcat1234.github.io/model-cost-guide/#plans">Monthly plans</a> · <a href="https://smurfcat1234.github.io/model-cost-guide/#usage">Subscription limits</a></sub>
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 <h3>🔎 <a href="https://github.com/SmurfCat1234/codecite">codecite</a></h3>
@@ -78,13 +82,6 @@ I like to start from the user's side: a vague "it freezes sometimes" becomes a s
 
 <p>Several agent profiles running on my own machine and a cloud VM, with Discord and Telegram bots, voice output and a web UI I use from my phone.</p>
 <sub>Hermes Agent · Linux VM · bot APIs</sub>
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-<h3>🌐 Websites</h3>
-<p>Hand-written sites and web front ends, from landing pages to app dashboards.</p>
-<sub>TypeScript · React · HTML / CSS</sub>
 </td>
 </tr>
 </table>
@@ -127,7 +124,7 @@ I like to start from the user's side: a vague "it freezes sometimes" becomes a s
   <img src="./assets/snake.svg" width="100%" alt="Contribution graph animation">
 </picture>
 
-<sub>The cards are rebuilt every day by a GitHub Action in this repository from public data.</sub>
+<sub>A GitHub Action rebuilds the activity cards daily from public data.</sub>
 
 <p align="center"><img src="./assets/footer.svg" width="100%" alt=""></p>
 
