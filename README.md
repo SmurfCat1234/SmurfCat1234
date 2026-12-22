@@ -2,6 +2,12 @@
   <img src="./assets/header.svg" width="100%" alt="SmurfCat1234, software engineer: Rust and wgpu rendering, iOS, macOS and Android apps, faster loading and a smoother UI, LifeOS, self-hosted AI agents">
 </p>
 
+## [Compare AI coding models](https://smurfcat1234.github.io/model-cost-guide/)
+
+I built this tool to see how much extra reasoning costs and when it improves coding scores. Compare Claude, GPT, and Gemini side by side, check API prices, and explore subscription limits.
+
+**[Open the comparison](https://smurfcat1234.github.io/model-cost-guide/)** · [Try a $1 limit per attempt](https://smurfcat1234.github.io/model-cost-guide/?test=frontier&view=limit&limit=1#compare) · [Source code](https://github.com/SmurfCat1234/model-cost-guide)
+
 ## About
 
 - 🦀 Lately most of my time goes into [Aurora Viewer](https://github.com/Aurora-Viewer/Aurora-Viewer), an open-source 3D virtual-world client in Rust with a wgpu renderer: rendering performance, loading reliability and cross-platform builds.
