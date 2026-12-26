@@ -64,9 +64,11 @@ I like to start from the user's side: a vague "it freezes sometimes" becomes a s
 <sub>Rust · tree-sitter · tantivy · ONNX · LLMs</sub>
 </td>
 <td width="50%" valign="top">
-<h3>🗂️ LifeOS</h3>
+<h3>🗂️ <a href="https://github.com/SmurfCat1234/lifeos-showcase">LifeOS</a></h3>
 <img src="https://img.shields.io/badge/private-3B4A2C?style=flat-square" alt="private">
-<p>A personal planning app that treats goals, habits and tasks like a Git repository: one shared Rust core with two front ends, a native egui app and a Tauri 2 desktop app.</p>
+<a href="https://github.com/SmurfCat1234/lifeos-showcase"><img src="https://img.shields.io/badge/overview-6FD3A8?style=flat-square" alt="overview"></a>
+<p>A local-first desktop planner in Rust and Tauri with an LLM copilot. It plans your day with Codex, Claude, Gemini or a local Ollama model, and proposes typed changes that you review and can undo.</p>
+<p><a href="https://github.com/SmurfCat1234/lifeos-showcase">Overview &amp; screenshots</a></p>
 <sub>Rust · egui · Tauri 2 · React · Tailwind</sub>
 </td>
 </tr>
