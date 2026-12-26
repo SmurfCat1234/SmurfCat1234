@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="SmurfCat1234, software engineer: Rust and wgpu rendering, iOS, macOS and Android apps, faster loading and a smoother UI, LifeOS, self-hosted AI agents">
+  <picture><source media="(max-width: 600px)" srcset="https://github.com/SmurfCat1234/SmurfCat1234/raw/main/assets/phone/header.svg"><img src="./assets/header.svg" width="100%" alt="SmurfCat1234, software engineer: Rust and wgpu rendering, iOS, macOS and Android apps, faster loading and a smoother UI, LifeOS, self-hosted AI agents"></picture>
 </p>
 
 ## About
@@ -43,7 +43,7 @@ I like to start from the user's side: a vague "it freezes sometimes" becomes a s
 ## Projects
 
 <p align="center">
-  <a href="https://smurfcat1234.github.io/model-cost-guide/"><img src="./assets/model-cost-guide.svg" width="100%" alt="Open Model Cost Guide. Compare FrontierCode 2.0 scores and cost per attempt for Opus, Sonnet, GPT, and Gemini at Medium effort."></a>
+  <a href="https://smurfcat1234.github.io/model-cost-guide/"><picture><source media="(max-width: 600px)" srcset="https://github.com/SmurfCat1234/SmurfCat1234/raw/main/assets/phone/model-cost-guide.svg"><img src="./assets/model-cost-guide.svg" width="100%" alt="Open Model Cost Guide. Compare FrontierCode 2.0 scores and cost per attempt for Opus, Sonnet, GPT, and Gemini at Medium effort."></picture></a>
 </p>
 
 <table>
@@ -110,12 +110,11 @@ I like to start from the user's side: a vague "it freezes sometimes" becomes a s
 ## GitHub activity
 
 <p align="center">
-  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3ASmurfCat1234+-user%3ASmurfCat1234&type=pullrequests"><img src="./assets/oss.svg" width="100%" alt="Open source, live from GitHub: pull requests merged upstream, combined stars of those projects, lines changed, recent pace and pull requests in review"></a>
+  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3ASmurfCat1234+-user%3ASmurfCat1234&type=pullrequests"><picture><source media="(max-width: 600px)" srcset="https://github.com/SmurfCat1234/SmurfCat1234/raw/main/assets/phone/oss.svg"><img src="./assets/oss.svg" width="100%" alt="Open source, live from GitHub: pull requests merged upstream, combined stars of those projects, lines changed, recent pace and pull requests in review"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/search?q=is%3Apr+author%3ASmurfCat1234+-user%3ASmurfCat1234&type=pullrequests&s=created&o=desc"><img src="./assets/latest-prs.svg" width="61.5%" alt="Latest upstream pull requests with size and status"></a>
-  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3ASmurfCat1234+-user%3ASmurfCat1234&type=pullrequests"><img src="./assets/merged-into.svg" width="36.5%" alt="Pull requests per upstream project"></a>
+  <a href="https://github.com/search?q=is%3Apr+author%3ASmurfCat1234+-user%3ASmurfCat1234&type=pullrequests&s=created&o=desc"><picture><source media="(max-width: 600px)" srcset="https://github.com/SmurfCat1234/SmurfCat1234/raw/main/assets/phone/pr-activity.svg"><img src="./assets/pr-activity.svg" width="100%" alt="Latest upstream pull requests with size and status, and pull requests per upstream project"></picture></a>
 </p>
 
 <picture>

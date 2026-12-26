@@ -207,15 +207,30 @@ def repos_card(s):
     return card(440, 248, "Where my PRs go", "\n".join(body), css)
 
 
-def header():
-    lines = [
-        "Rust · wgpu · Vulkan rendering",
-        "iOS, macOS and Android app development",
-        "Faster loading and a smoother UI",
-        "LifeOS: Rust core, egui and Tauri front ends",
-        "Self-hosted AI agents and automation",
-    ]
-    char_w, period = 10.2, 4.0
+HEADER_LINES = [
+    "Rust · wgpu · Vulkan rendering",
+    "iOS, macOS and Android app development",
+    "Faster loading and a smoother UI",
+    "LifeOS: Rust core, egui and Tauri front ends",
+    "Self-hosted AI agents and automation",
+]
+# Same points, shorter, so they fit a phone-width card at a readable size.
+HEADER_LINES_PHONE = [
+    "Rust · wgpu · Vulkan rendering",
+    "iOS, macOS and Android apps",
+    "Faster loading, smoother UI",
+    "LifeOS: Rust, egui, Tauri",
+    "Self-hosted AI agents",
+]
+
+
+def header(phone=False):
+    lines = HEADER_LINES_PHONE if phone else HEADER_LINES
+    if phone:
+        W, H, char_w, type_px, name_px = 360, 200, 9.0, 15, 34
+    else:
+        W, H, char_w, type_px, name_px = 900, 190, 10.2, 17, 44
+    period = 4.0
     total = period * len(lines)
     css, texts = [], []
     for i, line in enumerate(lines):
@@ -237,37 +252,48 @@ def header():
             f'<g class="l{i}"><clipPath id="cp{i}"><rect class="c{i}" x="0" y="-20" height="30" width="0"/></clipPath>'
             f'<text clip-path="url(#cp{i})" class="type" textLength="{w:.1f}" lengthAdjust="spacing">{escape(line)}</text></g>'
         )
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="900" height="190" viewBox="0 0 900 190" role="img" aria-label="{USER}: {escape(' / '.join(lines))}">
+    if phone:
+        top = (f'<text x="24" y="62" class="name">{USER}</text>\n'
+               f'<text x="25" y="88" class="tag">SOFTWARE ENGINEER</text>\n'
+               f'<text x="25" y="106" class="tag">RENDERING · PERFORMANCE · AI TOOLING</text>\n'
+               f'<g transform="translate(24,158)">')
+        glyph = f'<g transform="translate(296,26) scale(.7)" fill="none" stroke="{ACCENT}" stroke-width="2" opacity=".55">'
+        tag_css = f"font: 600 10.5px {MONO}; fill: {MUTED}; letter-spacing: 1.5px;"
+    else:
+        top = (f'<text x="44" y="82" class="name">{USER}</text>\n'
+               f'<text x="46" y="110" class="tag">SOFTWARE ENGINEER · RENDERING · PERFORMANCE · AI TOOLING</text>\n'
+               f'<g transform="translate(44,148)">')
+        glyph = f'<g transform="translate(760,40)" fill="none" stroke="{ACCENT}" stroke-width="1.5" opacity=".55">'
+        tag_css = f"font: 600 12px {MONO}; fill: {MUTED}; letter-spacing: 2px;"
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="{USER}: {escape(' / '.join(lines))}">
 <defs>
   <linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="{ACCENT}"/><stop offset="1" stop-color="{ACCENT_2}"/></linearGradient>
   <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0v24" fill="none" stroke="#1b2418" stroke-width="1"/></pattern>
   <radialGradient id="glow" cx="0.15" cy="0.2" r="0.7"><stop offset="0" stop-color="{ACCENT}" stop-opacity=".16"/><stop offset="1" stop-color="{ACCENT}" stop-opacity="0"/></radialGradient>
 </defs>
 <style>
-  .name {{ font: 700 44px {SANS}; fill: url(#g); }}
-  .type {{ font: 500 17px {MONO}; fill: {TEXT}; }}
-  .prompt {{ font: 700 17px {MONO}; fill: {ACCENT}; }}
-  .tag {{ font: 600 12px {MONO}; fill: {MUTED}; letter-spacing: 2px; }}
+  .name {{ font: 700 {name_px}px {SANS}; fill: url(#g); }}
+  .type {{ font: 500 {type_px}px {MONO}; fill: {TEXT}; }}
+  .prompt {{ font: 700 {type_px}px {MONO}; fill: {ACCENT}; }}
+  .tag {{ {tag_css} }}
   .scan {{ animation: scan 6s linear infinite; }}
   @keyframes blink {{ 50% {{ opacity: 0 }} }}
-  @keyframes scan {{ from {{ transform: translateX(-200px) }} to {{ transform: translateX(1100px) }} }}
+  @keyframes scan {{ from {{ transform: translateX(-200px) }} to {{ transform: translateX({W + 200}px) }} }}
 {chr(10).join(css)}
-  @media (prefers-reduced-motion: reduce) {{ * {{ animation: none !important; }} .l0 {{ opacity: 1 }} .c0 {{ width: 900px }} }}
+  @media (prefers-reduced-motion: reduce) {{ * {{ animation: none !important; }} .l0 {{ opacity: 1 }} .c0 {{ width: {W}px }} }}
 </style>
-<rect width="900" height="190" rx="12" fill="{BG}"/>
-<rect width="900" height="190" rx="12" fill="url(#grid)"/>
-<rect width="900" height="190" rx="12" fill="url(#glow)"/>
-<rect class="scan" x="0" y="0" width="160" height="2" fill="url(#g)" opacity=".7"/>
-<rect x="0.5" y="0.5" width="899" height="189" rx="12" fill="none" stroke="{BORDER}"/>
-<text x="44" y="82" class="name">{USER}</text>
-<text x="46" y="110" class="tag">SOFTWARE ENGINEER · RENDERING · PERFORMANCE · AI TOOLING</text>
-<g transform="translate(44,148)">
+<rect width="{W}" height="{H}" rx="12" fill="{BG}"/>
+<rect width="{W}" height="{H}" rx="12" fill="url(#grid)"/>
+<rect width="{W}" height="{H}" rx="12" fill="url(#glow)"/>
+<rect class="scan" x="0" y="0" width="{160 if not phone else 90}" height="2" fill="url(#g)" opacity=".7"/>
+<rect x="0.5" y="0.5" width="{W - 1}" height="{H - 1}" rx="12" fill="none" stroke="{BORDER}"/>
+{top}
   <text x="0" y="0" class="prompt">&gt;</text>
-  <g transform="translate(22,0)">
+  <g transform="translate({22 if not phone else 20},0)">
 {chr(10).join(texts)}
   </g>
 </g>
-<g transform="translate(760,40)" fill="none" stroke="{ACCENT}" stroke-width="1.5" opacity=".55">
+{glyph}
   <path d="M10 10l-10 10 10 10M50 10l10 10-10 10M36 4L24 36"/>
 </g>
 </svg>
@@ -329,6 +355,42 @@ def wide(width, height, body, label, extra_css=""):
 {body}
 </svg>
 """
+
+
+# Bigger type for the phone cards: they are drawn 360 wide and shown at ~290 px.
+PHONE_CSS = f"""
+  .k {{ font-size: 11.5px; }}
+  .big {{ font-size: 52px; }}
+  .h2 {{ font-size: 18px; }}
+  .p {{ font-size: 15px; }}
+  .m {{ font-size: 13px; }}
+  .n, .na {{ font-size: 19px; }}
+  .add, .del {{ font-size: 13px; }}
+"""
+
+
+def nest(cards, width, gap, horizontal):
+    """Put finished SVG cards next to (or under) each other in one image."""
+    sizes = [tuple(int(v) for v in re.search(r'width="(\d+)" height="(\d+)"', c).groups()) for c in cards]
+    if horizontal:
+        H = max(h for _, h in sizes)
+        W = width
+    else:
+        W = width
+        H = sum(h for _, h in sizes) + gap * (len(cards) - 1)
+    parts, off = [], 0
+    for c, (w, h) in zip(cards, sizes):
+        x, y = (off, 0) if horizontal else (0, off)
+        inner = re.sub(r'^<svg xmlns="http://www.w3.org/2000/svg" ', f'<svg x="{x}" y="{y}" ', c.strip(), count=1)
+        parts.append(inner)
+        off += (w if horizontal else h) + gap
+    if horizontal:
+        # right-align the last card so the pair fills the full width
+        last_w = sizes[-1][0]
+        parts[-1] = re.sub(r'^<svg x="\d+"', f'<svg x="{W - last_w}"', parts[-1], count=1)
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" '
+            f'aria-label="Latest upstream pull requests with size and status, and pull requests per upstream project">\n'
+            + "\n".join(parts) + "\n</svg>\n")
 
 
 def codecite_card():
@@ -401,6 +463,42 @@ def oss_card(s):
     return wide(W, 192, "\n".join(b), f"{len(merged)} pull requests merged upstream into projects with {fmt_k(stars)} combined stars")
 
 
+def oss_card_phone(s):
+    W = 360
+    prs = s["pr_list"]
+    merged = [p for p in prs if p["state"] == "MERGED"]
+    stars = sum(r["stars"] for r in s["repos"].values() if r["merged"])
+    adds = sum(p["additions"] for p in merged)
+    dels = sum(p["deletions"] for p in merged)
+    now = datetime.now(timezone.utc)
+    recent = sum(1 for p in merged if p["mergedAt"] and (now - datetime.fromisoformat(p["mergedAt"].replace("Z", "+00:00"))).days <= 90)
+    open_ = sum(1 for p in prs if p["state"] == "OPEN")
+    projects = len([r for r in s["repos"].values() if r["merged"]])
+    x2 = 24 + 31 * len(str(len(merged))) + 14
+    b = [
+        f'<circle cx="28" cy="30" r="4" fill="#3fb950"><animate attributeName="opacity" values="1;.3;1" dur="2s" repeatCount="indefinite"/></circle>',
+        f'<text x="40" y="34" class="k">OPEN SOURCE · LIVE FROM GITHUB</text>',
+        f'<text x="24" y="56" class="m">updated {now:%d %b %Y}</text>',
+        f'<text x="24" y="122" class="big">{len(merged)}</text>',
+        f'<text x="{x2}" y="98" class="h2">pull requests</text>',
+        f'<text x="{x2}" y="120" class="h2">merged upstream</text>',
+        f'<text x="24" y="150" class="m">into {projects} projects with</text>',
+        f'<text x="24" y="168" class="m"><tspan style="fill:{TEXT};font-weight:700">{fmt_k(stars)}</tspan> combined GitHub stars</text>',
+        f'<line x1="24" x2="{W - 24}" y1="188" y2="188" stroke="{BORDER}"/>',
+    ]
+    cols = [(f'<tspan class="add">+{adds:,}</tspan> <tspan class="del">−{dels:,}</tspan>', ("lines changed", "in merged PRs")),
+            (str(len(prs)), ("upstream", "pull requests")),
+            (str(recent), ("merged in the", "last 90 days")),
+            (str(open_), ("in review", "right now"))]
+    for i, (v, (lbl1, lbl2)) in enumerate(cols):
+        x = 24 + (i % 2) * 168
+        y = 218 + (i // 2) * 64
+        cls = "p" if i == 0 else ("na" if i == 3 else "n")
+        sub = f'<text x="{x}" y="{y + 19}" class="m">{escape(lbl1)}</text>' + (f'<text x="{x}" y="{y + 35}" class="m">{escape(lbl2)}</text>' if lbl2 else "")
+        b.append(f'<g class="row" style="animation-delay:{.2 + i * .1:.2f}s"><text x="{x}" y="{y}" class="{cls}">{v}</text>{sub}</g>')
+    return wide(W, 340, "\n".join(b), f"{len(merged)} pull requests merged upstream into projects with {fmt_k(stars)} combined stars", PHONE_CSS)
+
+
 # Owners whose name should not appear on the profile cards (still counted in totals).
 HIDE_OWNERS = {"secondlife"}
 
@@ -419,7 +517,7 @@ def short(t, n):
 
 def latest_card(s):
     W, rows = 540, 7
-    prs = sorted((p for p in s["pr_list"] if shown(p["repository"]["nameWithOwner"]) and not SKIP_TITLE.search(p["title"])), key=lambda p: p["createdAt"], reverse=True)[:rows]
+    prs = latest_prs(s, rows)
     b = [f'<text x="22" y="32" class="k">LATEST PULL REQUESTS</text>',
          f'<text x="{W - 22}" y="32" class="m" text-anchor="end">all of them ↗</text>']
     for i, p in enumerate(prs):
@@ -438,6 +536,107 @@ def latest_card(s):
             f'<text x="{W - 60}" y="{y + 1}" class="m" text-anchor="middle" style="fill:{pc};font-weight:600;font-size:10.5px">{pill}</text></g>'
         )
     return wide(W, 62 + rows * 44 - 6, "\n".join(b), "Latest upstream pull requests with size and status")
+
+
+def latest_prs(s, rows):
+    return sorted((p for p in s["pr_list"] if shown(p["repository"]["nameWithOwner"]) and not SKIP_TITLE.search(p["title"])),
+                  key=lambda p: p["createdAt"], reverse=True)[:rows]
+
+
+def latest_card_phone(s):
+    W, rows, step = 360, 7, 64
+    b = [f'<text x="20" y="32" class="k">LATEST PULL REQUESTS</text>']
+    for i, p in enumerate(latest_prs(s, rows)):
+        y = 66 + i * step
+        pill, pc = ("Merged", "#3fb950") if p["state"] == "MERGED" else (("In review", "#d29922") if p["state"] == "OPEN" else ("Closed", MUTED))
+        owner, name = p["repository"]["nameWithOwner"].split("/")
+        repo = name if owner.lower() == name.lower() else f"{owner}/{name}"
+        date = datetime.fromisoformat(p["createdAt"].replace("Z", "+00:00")).strftime("%d %b")
+        b.append(
+            f'<g class="row" style="animation-delay:{.15 + i * .08:.2f}s">'
+            f'<rect x="20" y="{y - 13}" width="14" height="14" rx="3" fill="none" stroke="{pc}" stroke-width="1.4"/>'
+            f'<text x="44" y="{y}" class="p" style="font-weight:600">{escape(short(p["title"], 34))}</text>'
+            f'<text x="44" y="{y + 20}" class="m">{escape(short(repo, 21))} · {date}</text>'
+            f'<text x="44" y="{y + 38}"><tspan class="add">+{p["additions"]:,}</tspan> <tspan class="del">−{p["deletions"]:,}</tspan></text>'
+            f'<rect x="{W - 104}" y="{y + 14}" width="84" height="22" rx="11" fill="{pc}" fill-opacity=".14" stroke="{pc}" stroke-opacity=".5"/>'
+            f'<text x="{W - 62}" y="{y + 29}" class="m" text-anchor="middle" style="fill:{pc};font-weight:600;font-size:12px">{pill}</text></g>'
+        )
+    return wide(W, 66 + rows * step - 18, "\n".join(b), "Latest upstream pull requests with size and status", PHONE_CSS)
+
+
+def merged_into_card_phone(s):
+    W, step = 360, 54
+    items = sorted(((k, v) for k, v in s["repos"].items() if (v["merged"] or v["open"]) and shown(k)),
+                   key=lambda kv: (-kv[1]["merged"], -kv[1]["open"]))[:6]
+    top = max((v["merged"] + v["open"] for _, v in items), default=1)
+    b = [f'<text x="20" y="32" class="k">WHERE THEY GO</text>']
+    for i, (repo, v) in enumerate(items):
+        y = 66 + i * step
+        name = repo.split("/")[1] if repo.split("/")[0].lower() == repo.split("/")[1].lower() else repo
+        b.append(
+            f'<g class="row" style="animation-delay:{.15 + i * .08:.2f}s">'
+            f'<text x="20" y="{y}" class="p" style="font-weight:600">{escape(short(name, 30))}</text>'
+            f'<text x="20" y="{y + 20}" class="m">★ {fmt_k(v["stars"])}</text>'
+            f'<text x="{W - 20}" y="{y}" class="na" text-anchor="end" style="font-size:17px">{v["merged"]}</text>'
+            f'<text x="{W - 20}" y="{y + 20}" class="m" text-anchor="end">{v["open"]} open</text>'
+            f'<rect x="84" y="{y + 11}" width="{W - 170}" height="6" rx="3" fill="#1c2616"/></g>'
+            f'<rect class="bar" style="animation-delay:{.25 + i * .08:.2f}s" x="84" y="{y + 11}" width="{max(3, (W - 170) * (v["merged"] + v["open"]) / top):.1f}" height="6" rx="3" fill="url(#bar)"/>'
+        )
+    return wide(W, 66 + len(items) * step - 14, "\n".join(b), "Pull requests per upstream project, with merged and open counts", PHONE_CSS)
+
+
+def model_cost_phone(desktop_svg):
+    """Phone layout of the hand-made Model Cost Guide card, rebuilt from its own rows so both stay in step."""
+    head = desktop_svg[: desktop_svg.rindex("</defs>", 0, desktop_svg.index("<style>"))]  # icon marks carry their own <defs>
+    head = re.sub(r'<svg [^>]*>', '', head, count=1)
+    head = re.sub(r'<style>.*', '', head, flags=re.S)  # (style comes after defs; keep defs only)
+    title = re.search(r'class="title">([^<]*)<', desktop_svg).group(1)
+    meta = re.search(r'class="meta">([^<]*)<', desktop_svg).group(1)
+    meta = re.sub(r"\s+·\s+", " · ", meta)
+    rows = []
+    for g in re.findall(r'<g transform="translate\(28 \d+\)">(.*?)</g>', desktop_svg, re.S):
+        mark = re.search(r'href="#(mark\d+)"', g).group(1)
+        name = re.search(r'class="model">([^<]*)<', g).group(1)
+        score = re.search(r'class="score">([^<]*)<', g).group(1)
+        cost = re.search(r'class="cost">([^<]*)<', g).group(1)
+        sw = float(re.search(r'width="([\d.]+)"[^>]*fill="url\(#score\)"', g).group(1))
+        cw = float(re.search(r'width="([\d.]+)"[^>]*fill="url\(#cost\)"', g).group(1))
+        rows.append((mark, name, score, cost, sw / 174, cw / 174))
+    W, step, y0 = 360, 74, 104
+    H = y0 + len(rows) * step - 8
+    bx, bw = 92, 170
+    body = []
+    for i, (mark, name, score, cost, sf, cf) in enumerate(rows):
+        y = y0 + i * step
+        d = i * 0.13
+        body.append(
+            f'<g transform="translate(24 {y})">'
+            f'<rect y="-13" width="26" height="26" rx="7" fill="#f6f8fa"/><use href="#{mark}" x="1" y="-12"/>'
+            f'<text x="38" y="6">{name}</text>'
+            f'<text y="34" class="label">SCORE</text>'
+            f'<rect x="{bx - 24}" y="25" width="{bw}" height="10" rx="5" class="track"/>'
+            f'<rect x="{bx - 24}" y="25" width="{bw * sf:.2f}" height="10" rx="5" fill="url(#score)" class="bar" style="animation-delay:{d:.2f}s"/>'
+            f'<text x="{W - 48}" y="35" class="score">{score}</text>'
+            f'<text y="54" class="label">COST</text>'
+            f'<rect x="{bx - 24}" y="45" width="{bw}" height="10" rx="5" class="track"/>'
+            f'<rect x="{bx - 24}" y="45" width="{bw * cf:.2f}" height="10" rx="5" fill="url(#cost)" class="bar" style="animation-delay:{d + .1:.2f}s"/>'
+            f'<text x="{W - 48}" y="55" class="cost">{cost}</text></g>'
+        )
+    style = desktop_svg[desktop_svg.index("<style>"): desktop_svg.index("</style>") + 8]
+    style = style.replace(".title { font-size: 27px;", ".title { font-size: 24px;").replace(
+        ".meta { font-size: 14px; fill: #c1cabe; text-anchor: end;", ".meta { font-size: 13px; fill: #c1cabe;")
+    style = style.replace(".score { fill: #b6f23a;", ".score { font-size: 15px; fill: #b6f23a;").replace(
+        ".cost { fill: #ffd49a;", ".cost { font-size: 15px; fill: #ffd49a;").replace(
+        ".label { font-size: 13px;", ".label { font-size: 12px;")
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-labelledby="title desc">\n'
+            f'<!-- Phone layout generated by scripts/build_cards.py from assets/model-cost-guide.svg. -->'
+            f'{head}</defs>\n{style}\n'
+            f'<rect x=".5" y=".5" width="{W - 1}" height="{H - 1}" rx="12" fill="#111a0f" stroke="#3d4a2c"/>\n'
+            f'<rect x=".5" y=".5" width="{W - 1}" height="{H - 1}" rx="12" fill="url(#glow)"/>\n'
+            f'<text x="24" y="40" class="title">{title}</text>\n'
+            f'<rect x="{24 + 14.5 * len(title) + 6:.0f}" y="20" width="11" height="22" fill="#b6f23a" class="cursor"/>\n'
+            f'<text x="24" y="66" class="meta">{meta}</text>\n'
+            + "\n".join(body) + "\n</svg>\n")
 
 
 def merged_into_card(s):
@@ -468,8 +667,16 @@ def main():
     (OUT / "footer.svg").write_text(footer(), encoding="utf-8")
     (OUT / "codecite.svg").write_text(codecite_card(), encoding="utf-8")
     (OUT / "oss.svg").write_text(oss_card(stats), encoding="utf-8")
-    (OUT / "latest-prs.svg").write_text(latest_card(stats), encoding="utf-8")
-    (OUT / "merged-into.svg").write_text(merged_into_card(stats), encoding="utf-8")
+    # The two activity cards share one image: side by side on desktop, stacked on phones.
+    (OUT / "pr-activity.svg").write_text(nest([latest_card(stats), merged_into_card(stats)], 880, 16, True), encoding="utf-8")
+    phone = OUT / "phone"
+    phone.mkdir(exist_ok=True)
+    (phone / "header.svg").write_text(header(phone=True), encoding="utf-8")
+    (phone / "oss.svg").write_text(oss_card_phone(stats), encoding="utf-8")
+    (phone / "pr-activity.svg").write_text(nest([latest_card_phone(stats), merged_into_card_phone(stats)], 360, 14, False), encoding="utf-8")
+    mcg = OUT / "model-cost-guide.svg"
+    if mcg.exists():
+        (phone / "model-cost-guide.svg").write_text(model_cost_phone(mcg.read_text(encoding="utf-8")), encoding="utf-8")
     print(json.dumps({k: v for k, v in stats.items() if k not in ("repos", "pr_list")}, indent=2))
 
 
