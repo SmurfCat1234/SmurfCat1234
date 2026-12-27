@@ -211,7 +211,6 @@ HEADER_LINES = [
     "Rust · wgpu · Vulkan rendering",
     "iOS, macOS and Android app development",
     "Faster loading and a smoother UI",
-    "LifeOS: Rust core, egui and Tauri front ends",
     "Self-hosted AI agents and automation",
 ]
 # Same points, shorter, so they fit a phone-width card at a readable size.
@@ -219,7 +218,6 @@ HEADER_LINES_PHONE = [
     "Rust · wgpu · Vulkan rendering",
     "iOS, macOS and Android apps",
     "Faster loading, smoother UI",
-    "LifeOS: Rust, egui, Tauri",
     "Self-hosted AI agents",
 ]
 

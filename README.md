@@ -1,5 +1,5 @@
 <p align="center">
-  <picture><source media="(max-width: 600px)" srcset="https://github.com/SmurfCat1234/SmurfCat1234/raw/main/assets/phone/header.svg"><img src="./assets/header.svg" width="100%" alt="SmurfCat1234, software engineer: Rust and wgpu rendering, iOS, macOS and Android apps, faster loading and a smoother UI, LifeOS, self-hosted AI agents"></picture>
+  <picture><source media="(max-width: 600px)" srcset="https://github.com/SmurfCat1234/SmurfCat1234/raw/main/assets/phone/header.svg"><img src="./assets/header.svg" width="100%" alt="SmurfCat1234, software engineer: Rust and wgpu rendering, iOS, macOS and Android apps, faster loading and a smoother UI, self-hosted AI agents"></picture>
 </p>
 
 ## About
@@ -57,19 +57,11 @@ I like to start from the user's side: a vague "it freezes sometimes" becomes a s
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
 <h3>🔎 <a href="https://github.com/SmurfCat1234/codecite">codecite</a></h3>
 <a href="https://github.com/SmurfCat1234/codecite"><img src="https://img.shields.io/badge/code-13233A?style=flat-square&logo=github&logoColor=white" alt="code"></a>
 <p>Ask questions about a large codebase (wgpu, 360k lines of Rust) and get answers that cite <code>file:line</code>. Tested on 86 real bug reports fixed after the indexed snapshot: hybrid search puts a file from the real fix in the top 5 for 70 % of them, and the README explains the misses.</p>
 <sub>Rust · tree-sitter · tantivy · ONNX · LLMs</sub>
-</td>
-<td width="50%" valign="top">
-<h3>🗂️ <a href="https://github.com/SmurfCat1234/lifeos-showcase">LifeOS</a></h3>
-<img src="https://img.shields.io/badge/private-3B4A2C?style=flat-square" alt="private">
-<a href="https://github.com/SmurfCat1234/lifeos-showcase"><img src="https://img.shields.io/badge/overview-6FD3A8?style=flat-square" alt="overview"></a>
-<p>A local-first desktop planner in Rust and Tauri with an LLM copilot. It plans your day with Codex, Claude, Gemini or a local Ollama model, and proposes typed changes that you review and can undo.</p>
-<p><a href="https://github.com/SmurfCat1234/lifeos-showcase">Overview &amp; screenshots</a></p>
-<sub>Rust · egui · Tauri 2 · React · Tailwind</sub>
 </td>
 </tr>
 <tr>
