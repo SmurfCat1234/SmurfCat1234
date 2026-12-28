@@ -35,7 +35,7 @@
 <rect x="0.5" y="0.5" width="359" height="339" rx="12" fill="url(#gl)"/>
 <circle cx="28" cy="30" r="4" fill="#3fb950"><animate attributeName="opacity" values="1;.3;1" dur="2s" repeatCount="indefinite"/></circle>
 <text x="40" y="34" class="k">OPEN SOURCE · LIVE FROM GITHUB</text>
-<text x="24" y="56" class="m">updated 27 Dec 2026</text>
+<text x="24" y="56" class="m">updated 28 Dec 2026</text>
 <text x="24" y="122" class="big">24</text>
 <text x="100" y="98" class="h2">pull requests</text>
 <text x="100" y="120" class="h2">merged upstream</text>
