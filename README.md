@@ -60,7 +60,7 @@ I like to start from the user's side: a vague "it freezes sometimes" becomes a s
 <td colspan="2" valign="top">
 <h3>🔎 <a href="https://github.com/SmurfCat1234/codecite">codecite</a></h3>
 <a href="https://github.com/SmurfCat1234/codecite"><img src="https://img.shields.io/badge/code-13233A?style=flat-square&logo=github&logoColor=white" alt="code"></a>
-<p>Ask questions about a large codebase (wgpu, 360k lines of Rust) and get answers that cite <code>file:line</code>. Tested on 86 real bug reports fixed after the indexed snapshot: hybrid search puts a file from the real fix in the top 5 for 70 % of them, and the README explains the misses.</p>
+<p>Ask questions about a large codebase (wgpu, 360k lines of Rust) and get answers that cite <code>file:line</code>. Tested on 101 questions, 86 of them real bug reports fixed after the indexed snapshot: hybrid search puts a right file in its top 5 for 70 %, and the README explains the misses.</p>
 <sub>Rust · tree-sitter · tantivy · ONNX · LLMs</sub>
 </td>
 </tr>
